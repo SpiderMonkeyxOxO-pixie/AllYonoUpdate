@@ -2087,8 +2087,8 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: "Why \"Stale by Definition\" Is Different From \"Wrong\"",
         paragraphs: [
-          "This page is not claiming Money Rummy's operator lied about being the 57th platform on launch day — AllYonoUpdate.com has no basis to make that call either way, and never did. The point is narrower and doesn't depend on that unresolved question at all: even a perfectly accurate count on 9 September 2026 describes a network that, by 21 November 2026, has at least five more members than it did that day.",
-          "A platform-count claim tied to a launch date is a snapshot, not a running total. Nothing in Money Rummy's own listing has been revised to reflect the five launches that followed it, and nothing about that is unusual — a launch-day claim is written once, at launch. The gap only becomes visible when, as here, enough time and enough new launches have passed that the original framing stops matching the network it describes.",
+          "This page is not claiming Money Rummy's operator lied about being the 57th platform on launch day — AllYonoUpdate.com has no basis to make that call either way, and never did. The point is narrower and doesn't depend on that unresolved question at all: even a perfectly accurate count on 9 September 2026 describes a network that, by 29 November 2026, has at least six more members than it did that day.",
+          "A platform-count claim tied to a launch date is a snapshot, not a running total. Nothing in Money Rummy's own listing has been revised to reflect the six launches that followed it, and nothing about that is unusual — a launch-day claim is written once, at launch. The gap only becomes visible when, as here, enough time and enough new launches have passed that the original framing stops matching the network it describes.",
         ],
       },
       {
