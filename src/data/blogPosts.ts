@@ -5184,7 +5184,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'New Yono Apps, November 2026: What Was Added and What to Check',
     keywords: ['yono new app', 'new yono app', 'new yono games 2026', 'new yono all games 2026 november'],
     publishedDate: '2026-11-02',
-    lastReviewedDate: '2026-11-02',
+    lastReviewedDate: '2026-11-30',
     postType: 'launch-status',
     image: { src: '/images/blog/new-yono-apps-november-2026.webp', alt: 'New Yono Apps: November 2026 — featured guide graphic' },
     relatedCategoryPath: '/new-yono-games/',
