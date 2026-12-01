@@ -25,6 +25,24 @@ export interface Notice {
 
 export const notices: Notice[] = [
   {
+    slug: 'spin-dost-is-now-live',
+    status: 'Confirmed',
+    category: 'Game Updates',
+    updateType: 'Platform Launch',
+    publishedDate: 'December 1, 2026',
+    lastReviewedDate: 'December 1, 2026',
+    headline: 'Spin Dost Is Now Live',
+    summary:
+      "Spin Dost launched on 1 December 2026 at 8:00 AM IST as a new real-money gaming app on the Yono network and has joined the All Yono directory with a recorded download link. Its game type, welcome bonus, minimum deposit, and minimum withdrawal have not yet been independently confirmed by AllYonoUpdate.com.",
+    sourceLabel: 'spindostagenthub.me',
+    sourceUrl: 'https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073',
+    sourceVerified: false,
+    entity: 'Spin Dost',
+    previousState: 'Scheduled to launch 1 December 2026; not yet listed with a working download link.',
+    currentState: 'Live, with a recorded download link. Its app page and directory record have been updated accordingly.',
+    userAction: "Review the Spin Dost app page for the current download link, and treat its game type, bonus, deposit, and withdrawal details as unconfirmed until independently checked.",
+  },
+  {
     slug: 'rush-gala-is-now-live',
     status: 'Confirmed',
     category: 'Game Updates',
