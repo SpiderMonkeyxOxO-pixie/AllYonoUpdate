@@ -4827,6 +4827,7 @@ const allBlogPosts: BlogPost[] = [
       { label: 'All Yono Games List', href: '/all-yono-games/' },
       { label: 'Money Rummy Launch Status: What We Know So Far', href: '/blog/money-rummy-launch-status/' },
       { label: 'Spin Rummy Promo Code: What to Expect at Launch', href: '/blog/spin-rummy-promo-code/' },
+      { label: 'Spin Rummy: App Page & Download Link', href: '/app/spin-rummy/' },
     ],
   },
   {
@@ -4894,6 +4895,7 @@ const allBlogPosts: BlogPost[] = [
     ],
     relatedArticles: [
       { label: 'Spin Rummy Launch Status: Date, Time & What to Expect', href: '/blog/spin-rummy-launch-status/' },
+      { label: 'Spin Rummy: App Page & Download Link', href: '/app/spin-rummy/' },
       { label: 'Yono 777 Password & Code Guide', href: '/blog/yono-777-password/' },
       { label: 'All Yono Games List', href: '/all-yono-games/' },
     ],
