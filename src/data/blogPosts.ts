@@ -312,14 +312,14 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Max Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['max rummy apk', 'max rummy', 'max rummy download', 'max rummy new'],
     publishedDate: '2026-07-09',
-    lastReviewedDate: '2026-07-09',
+    lastReviewedDate: '2026-12-04',
     image: { src: '/images/blog/max-rummy-apk-guide.webp', alt: 'Max Rummy APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
       {
         heading: 'What Is Max Rummy',
         paragraphs: [
-          'Max Rummy is the newest rummy-style app added to the All Yono directory, presented by its publisher as a skill-based card game built around standard rummy sequence-and-set rules. It joins an existing cluster of rummy-style titles tracked on this site, including ABC Rummy, Boss Rummy, Joy Rummy, and Rummy888.',
+          'Max Rummy is a rummy-style app tracked on this site, presented by its publisher as a skill-based card game built around standard rummy sequence-and-set rules. One feature sets it apart from most of the other rummy-style apps in this directory: Max Rummy\'s own platform advertises a "Mystery Bonus" — a random reward claimed daily. This directory has not independently tested or verified that feature; see our separate [Max Rummy Mystery Bonus breakdown](/blog/max-rummy-mystery-bonus) for exactly what is and isn\'t confirmed about it. Max Rummy joins an existing cluster of rummy-style titles tracked on this site, including ABC Rummy, Boss Rummy, Joy Rummy, and Rummy888.',
           'AllYonoUpdate.com does not develop, host, or operate Max Rummy or any other app in this directory. The APK file itself is never stored on this website, and the Download button on the Max Rummy app page leads directly to the platform\'s own website.',
         ],
       },
@@ -411,14 +411,14 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Joy Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['joy rummy apk', 'joy rummy', 'joy rummy download', 'joy rummy app'],
     publishedDate: '2026-11-02',
-    lastReviewedDate: '2026-11-02',
+    lastReviewedDate: '2026-12-04',
     image: { src: '/images/blog/joy-rummy-apk-guide.webp', alt: 'Joy Rummy APK download illustration with a phone and app icons' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
       {
         heading: 'What Is Joy Rummy',
         paragraphs: [
-          'Joy Rummy is a rummy-style app tracked in the All Yono directory, listed here as a casual-focused entry in the same category cluster as ABC Rummy, Boss Rummy, Rummy888, Max Rummy, and Yono Rummy.',
+          'Joy Rummy is a rummy-style app tracked in the All Yono directory, listed here as a casual-focused entry in the same category cluster as ABC Rummy, Boss Rummy, Rummy888, Max Rummy, and Yono Rummy. A separate third-party software listing names FZB Shopcom Ecommerce Private Limited as the app\'s developer and describes it as a free-to-play, standard 52-card rummy format — neither detail has been independently confirmed by this directory, but it\'s a more specific starting point than most newly-added listings here get.',
           'AllYonoUpdate.com does not develop, host, or operate Joy Rummy or any other app in this directory. The APK file itself is never stored on this website, and the Download button on the Joy Rummy app page leads directly to the platform\'s own website.',
         ],
       },
