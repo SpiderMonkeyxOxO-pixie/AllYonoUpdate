@@ -6777,6 +6777,97 @@ const allBlogPosts: BlogPost[] = [
       { label: 'Jaiho Play: App Page & Download Link', href: '/app/jaiho-play/' },
     ],
   },
+  {
+    slug: 'jaiho-apps-which-is-which',
+    title: 'Jaiho Apps: Which Is Which? All 8 Jaiho-Branded Apps Compared',
+    metaDescription: 'Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win and Jaiho91 — eight separate apps sharing the Jaiho name, compared side by side.',
+    h1: 'Jaiho Apps: Which Is Which? All 8 Jaiho-Branded Apps Compared',
+    keywords: ['jaiho apps', 'jaiho apk', 'which jaiho app', 'jaiho play', 'jaiho spin', 'jaiho91', 'jahio 777'],
+    publishedDate: '2026-12-07',
+    lastReviewedDate: '2026-12-07',
+    postType: 'guide',
+    image: { src: '/images/blog/jaiho-apps-which-is-which.webp', alt: 'Jaiho Apps: Which Is Which? — featured guide graphic' },
+    relatedCategoryPath: '/new-yono-games/',
+    sections: [
+      {
+        heading: 'The Short Answer',
+        paragraphs: [
+          '"Jaiho" is used across 8 separate apps in this directory, not one. AllYonoUpdate.com currently tracks Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — each with its own download link, its own category, and no confirmed shared ownership between them. Six of the eight already have their own dedicated guide on this site; this page is the single comparison that ties all eight together.',
+        ],
+      },
+      {
+        heading: 'All 8 Jaiho Apps at a Glance',
+        paragraphs: [
+          '• Jaiho Play — category: rummy. Downloads from jaihogo.com. [App page](/app/jaiho-play/) · [Launch status](/blog/jaiho-play-launch-status/).',
+          '• Jahio 777 — category: sevens. Downloads from jaiho77772.com. [App page](/app/jahio-777/) · [APK guide](/blog/jahio-777-apk-guide/).',
+          '• Jaiho Arcade — category: arcade. Downloads from jaihoarcade18.com. [App page](/app/jaiho-arcade/) · [APK guide](/blog/jaiho-arcade-apk-guide/).',
+          '• Jaiho Rummy — category: rummy. Downloads from jaihorummy1.com. [App page](/app/jaiho-rummy/) — no dedicated guide yet.',
+          '• Jaiho Slot — category: slots. Downloads from jaihoslots23.com. [App page](/app/jaiho-slot/) — no dedicated guide yet.',
+          '• Jaiho Spin — category: spin. Downloads from jaihospin11.com. [App page](/app/jaiho-spin/) · [APK guide](/blog/jaiho-spin-apk-guide/).',
+          '• Jaiho Win — category: spin. Downloads from jaihowin11.com. [App page](/app/jaiho-win/) · [APK guide](/blog/jaiho-win-apk-guide/).',
+          '• Jaiho91 — category: rummy. Downloads from 91jaihoapp.com. [App page](/app/jaiho91/) · [APK guide](/blog/jaiho91-apk-guide/).',
+          'No bonus amount, referral terms, file size, or Android version requirement is independently verified for any of these 8 apps. Where a platform\'s own website states a figure, that figure is the publisher\'s own marketing claim, not something AllYonoUpdate.com has checked.',
+        ],
+      },
+      {
+        heading: 'Each Jaiho App, One at a Time',
+        paragraphs: [
+          'Jaiho Play is the only one of the 8 with a confirmed launch date: 15 October 2026. It is categorized as rummy, is featured in this directory, and is tagged LIVE. Its current download link points to jaihogo.com. See its [launch status page](/blog/jaiho-play-launch-status/) for what has been tracked since launch.',
+          'Jahio 777 — note the transposed spelling, "Jahio" rather than "Jaiho" — is grouped under this directory\'s sevens category, alongside other reel-and-number 777-style apps. Its current download link points to jaiho77772.com. It has its own [dedicated APK guide](/blog/jahio-777-apk-guide/) covering how 777-style apps typically work and a safety checklist. Not yet confirmed: launch date, bonus amount, file size.',
+          'Jaiho Arcade is filed under the arcade category. Its current download link points to jaihoarcade18.com. It has its own [dedicated APK guide](/blog/jaiho-arcade-apk-guide/), published 28 November 2026, covering its current download status and how it differs from Jaiho Play and Jaiho Rummy. Launch date, bonus amount, and file size remain unconfirmed for this entry.',
+          'Jaiho Rummy sits in the rummy category, the largest single category in this directory. Its current download link points to jaihorummy1.com. Of the eight apps covered here, this is one of only two with no dedicated guide yet — only its own app page. As with most entries here, its launch date, bonus amount, and file size aren\'t confirmed.',
+          'Jaiho Slot is categorized under slots. Its current download link points to jaihoslots23.com. Like Jaiho Rummy, it has no dedicated guide yet beyond its own app page. Launch date, bonus amount, and file size remain unconfirmed for this one too.',
+          'Jaiho Spin is categorized under spin. Its current download link points to jaihospin11.com. It has an existing [dedicated guide](/blog/jaiho-spin-apk-guide/) on this site, published 18 October 2026 — though that guide was written before three of the other seven apps covered here (Jahio 777, Jaiho Win, and Jaiho91) existed in this directory, so it should not be treated as the full picture of the Jaiho name. For Jaiho Spin itself, launch date, bonus amount, and file size are still unconfirmed.',
+          'Jaiho Win is also categorized under spin, a separate listing from Jaiho Spin despite sharing that category. Its current download link points to jaihowin11.com. It has its own [dedicated APK guide](/blog/jaiho-win-apk-guide/), published 26 November 2026, covering its current download status and how it relates to other Jaiho-named apps. Its launch date, bonus amount, and file size haven\'t been confirmed either.',
+          'Jaiho91 is categorized under rummy. Its current download link points to 91jaihoapp.com. It has its own [dedicated APK guide](/blog/jaiho91-apk-guide/) covering sequence-and-set rummy rules and a safety checklist. Launch date, bonus amount, and file size are not yet confirmed for Jaiho91.',
+        ],
+      },
+      {
+        heading: 'Why So Many Apps Share the Jaiho Name',
+        paragraphs: [
+          '"Jaiho" is a popular naming style reused by multiple separately operated apps in this space, the same way "Yono," "Spin," and "777" get reused across dozens of unrelated listings in this directory. A shared word in the name is not evidence of shared ownership, shared code, or a shared bonus system — each of the 8 apps above downloads from its own domain and should be treated as its own listing until proven otherwise.',
+        ],
+      },
+      {
+        heading: 'How to Avoid Downloading the Wrong One',
+        paragraphs: [
+          'Match the download domain to the app page before tapping install — the 8 domains above do not overlap. Do not enter a referral or promo code from one Jaiho app into another; codes belong to the app they were issued for. Check the publisher name shown on the Android install screen rather than relying on the app\'s display name alone. Review the permissions requested at install time, and treat any "100% guaranteed" bonus or winning claim as marketing, not a verified fact.',
+        ],
+      },
+      {
+        heading: 'About This Listing',
+        paragraphs: [
+          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host, or operate any of the 8 Jaiho-branded apps covered here, and none of their APK files is stored on this website. Every Download button on each app\'s own page leads directly to that platform\'s own website. Being listed here is not an endorsement.',
+        ],
+      },
+      {
+        heading: 'Notice',
+        paragraphs: [
+          '18+ only. Online money games are prohibited in India under the Promotion and Regulation of Online Gaming Act, 2025. Some apps listed in this directory are not available in certain Indian states, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — this page does not state that any specific app is legal or illegal in your location, so check your state\'s current regulations first. This page records information for reference and is not an invitation to play for money. AllYonoUpdate.com has not independently verified any bonus, referral, or reward claim shown on a platform\'s own website.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Are all the Jaiho apps the same?', answer: 'No. AllYonoUpdate.com tracks eight separate Jaiho-branded entries — Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — each with its own download link and no confirmed shared ownership.' },
+      { question: 'What is the difference between Jaiho Spin and Jaiho Win?', answer: 'Both are filed under this directory\'s spin category, but they are separate listings with separate download links — Jaiho Spin at jaihospin11.com and Jaiho Win at jaihowin11.com. A code or account for one does not carry over to the other.' },
+      { question: 'Why is it spelled "Jahio 777" instead of "Jaiho 777"?', answer: 'That is the spelling recorded for this specific listing, whose current download link runs through jaiho77772.com. Whether the transposed spelling is intentional branding or a lookalike naming pattern has not been independently confirmed — treat it as its own separate entry, not a typo for "Jaiho 777."' },
+      { question: 'Which Jaiho apps still have no dedicated guide?', answer: 'Jaiho Rummy and Jaiho Slot are the only two of the eight without their own dedicated guide on this site — each currently has only its own app page.' },
+      { question: 'Which Jaiho app launched most recently?', answer: 'Jaiho Play is the only one of the eight with a confirmed launch date — 15 October 2026. The other seven do not have a confirmed launch date on record; 7 November 2026 is only the date this directory last checked their listings, not when each app actually went live.' },
+      { question: 'Does AllYonoUpdate.com host any of these Jaiho APK files?', answer: 'No. AllYonoUpdate.com does not host or operate any APK files for any of the eight Jaiho-branded apps. Every Download button leads directly to that app\'s own platform website.' },
+      { question: 'Has AllYonoUpdate.com verified the bonus or referral terms for any Jaiho app?', answer: 'No. None of the eight Jaiho-branded listings in this directory has an independently verified bonus, referral, or reward amount. Any figure shown on a platform\'s own website is that publisher\'s own marketing claim.' },
+    ],
+    relatedArticles: [
+      { label: 'Jaiho Play: App Page', href: '/app/jaiho-play/' },
+      { label: 'Jaiho Play: Launch Status', href: '/blog/jaiho-play-launch-status/' },
+      { label: 'Jahio 777 APK Guide', href: '/blog/jahio-777-apk-guide/' },
+      { label: 'Jaiho Arcade APK Guide', href: '/blog/jaiho-arcade-apk-guide/' },
+      { label: 'Jaiho Spin APK Guide', href: '/blog/jaiho-spin-apk-guide/' },
+      { label: 'Jaiho Win APK Guide', href: '/blog/jaiho-win-apk-guide/' },
+      { label: 'Jaiho91 APK Guide', href: '/blog/jaiho91-apk-guide/' },
+      { label: 'Jaiho Rummy: App Page', href: '/app/jaiho-rummy/' },
+      { label: 'Jaiho Slot: App Page', href: '/app/jaiho-slot/' },
+    ],
+  },
 ];
 
 // Posts dated in the future stay hidden until 07:00 IST on their publish date.
