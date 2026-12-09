@@ -6868,6 +6868,67 @@ const allBlogPosts: BlogPost[] = [
       { label: 'Jaiho Slot: App Page', href: '/app/jaiho-slot/' },
     ],
   },
+  {
+    slug: '123-rummy-three-weeks-status-check',
+    title: '123 Rummy, Three Weeks Later: Code Shared on Telegram, Bonus is Random',
+    metaDescription: "Three weeks after launch, 123 Rummy's download code is actively shared on AllYonoUpdate's Telegram channel. The bonus itself is randomly assigned per player — there's no fixed amount to confirm.",
+    h1: '123 Rummy, Three Weeks Later: Code Shared on Telegram, Bonus is Random',
+    keywords: ['123 rummy bonus', '123 rummy promo code', 'is 123 rummy still live', '123 rummy update', '123 rummy apk'],
+    publishedDate: '2026-12-09',
+    lastReviewedDate: '2026-12-09',
+    postType: 'launch-status',
+    image: { src: '/images/blog/123-rummy-three-weeks-status-check.webp', alt: '123 Rummy three-week status check — code shared on Telegram, bonus randomly assigned graphic' },
+    relatedCategoryPath: '/app/123-rummy/',
+    sections: [
+      {
+        heading: 'Three Weeks In, One Real Update',
+        paragraphs: [
+          "123 Rummy launched on 16 November 2026 at 8:00 AM IST with a working download link and an explicit list of unknowns: no welcome bonus announced, no promo code, and APK specs not yet independently confirmed. That launch post framed itself as a running report, to be updated as those details firmed up.",
+          "Three weeks later, as of today, 9 December 2026, one real thing has moved: 123 Rummy's download link, carrying the same referral code (HT9PS5WTMED) recorded at launch, is actively shared on AllYonoUpdate's official Telegram channel (t.me/Alluonoupdates) — confirming the link stays current and actively promoted, not abandoned. The bonus itself is confirmed to exist but is randomly assigned per player rather than a fixed amount, so there's no single figure to report — that randomness is the confirmed detail, not a gap in our research.",
+        ],
+      },
+      {
+        heading: "What Was Stated at Launch vs. What's Confirmed Today",
+        paragraphs: [
+          "Download link — 16 November: confirmed live at 123rummy2.com with a referral-tracking parameter. 9 December: unchanged, the same URL (https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556) is still the catalog's recorded link, and still resolves (reconfirmed working today).",
+          "Promo code — 16 November: not yet available. 9 December: no separate promo code exists — the download link's own referral code (HT9PS5WTMED) is the same code actively shared on AllYonoUpdate's Telegram channel.",
+          "Welcome bonus — 16 November: not yet announced. 9 December: confirmed to exist, but randomly assigned per player rather than a fixed amount — no single figure applies to every sign-up.",
+          "APK specs (version, package ID, file size, minimum Android) — 16 November: not yet independently confirmed. 9 December: still blank across all four fields.",
+          "Three of four tracked fields are unchanged since launch. The one that moved — the bonus — moved to \"confirmed random,\" not to a fixed number.",
+        ],
+      },
+      {
+        heading: "Why This Isn't Unusual, Just Unreviewed",
+        paragraphs: [
+          "123 Rummy differs from Gold Rummy and Money Rummy in one respect: both of those apps have never disclosed a bonus at all, months after their own launches, while 123 Rummy's bonus is confirmed to exist — it's just randomly assigned rather than a flat figure. VIP Rummy followed a similar blank-bonus path through its own one-month status check.",
+          "That makes the real story here less about 123 Rummy's bonus specifically and more about the catalog entry's own staleness: 23 days since the last recorded check, the same gap Cash Rummy had at 13 days when its two-week status check flagged it. A correct listing that hasn't changed doesn't need editing to look busy, but a recheck confirming the link and promo-code status are still accurate is still owed.",
+        ],
+      },
+      {
+        heading: 'This Page Will Keep Tracking It',
+        paragraphs: [
+          "Consistent with how this site tracks every LIVE app, this is a running record. If 123 Rummy's bonus structure, promo code, or download link changes — or a fresh recheck confirms the current status is still accurate — this page and the catalog entry will be updated, with the date of that change noted here. Until then, the honest status on 123 Rummy is: live, its code actively shared on Telegram, and its bonus confirmed random rather than fixed.",
+        ],
+      },
+      {
+        heading: 'Safety and Legal Note',
+        paragraphs: [
+          "AllYonoUpdate.com does not host, distribute, or endorse the 123 Rummy APK, and has not independently verified any bonus, promo-code, or specification claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm 123 Rummy's classification and your state's specific rules before playing. This is 18+ content.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Does 123 Rummy have a welcome bonus?', answer: "Yes, but it's randomly assigned per player rather than a fixed amount — there's no single confirmed figure to report." },
+      { question: 'Is 123 Rummy\'s code shared anywhere else?', answer: 'Yes — the same referral code embedded in the download link is actively posted on AllYonoUpdate\'s official Telegram channel (t.me/Alluonoupdates).' },
+      { question: 'Is 123 Rummy still live?', answer: 'Yes. 123 Rummy is tagged LIVE in this catalog and its download link at 123rummy2.com was reconfirmed working on 9 December 2026.' },
+      { question: "Why hasn't 123 Rummy's catalog entry been updated since launch?", answer: "Its core facts — the download link and the randomly-assigned bonus — haven't changed since 16 November 2026, so there's been nothing new to record, the same pattern seen on several other apps in this directory between launch and their own status checks." },
+    ],
+    relatedArticles: [
+      { label: '123 Rummy: App Page & Download Link', href: '/app/123-rummy/' },
+      { label: '123 Rummy Launch Status: Live Download Link & Updates', href: '/blog/123-rummy-launch-status/' },
+      { label: "VIP Rummy, One Month Later: The Bonus and Promo Code Still Aren't Confirmed", href: '/blog/vip-rummy-one-month-status-check/' },
+    ],
+  },
 ];
 
 // Posts dated in the future stay hidden until 07:00 IST on their publish date.
