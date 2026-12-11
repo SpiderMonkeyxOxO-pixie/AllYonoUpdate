@@ -1859,7 +1859,7 @@ const allBlogPosts: BlogPost[] = [
     ],
     relatedArticles: [
       { label: 'Win Rummy: App Page & Download Link', href: '/app/win-rummy/' },
-      { label: 'DhanGame: Release Date, Welcome Bonus & Promo Code', href: '/blog/dhan-game-launch-guide/' },
+      { label: 'DhanGame: Download Link, Welcome Bonus & Promo Code', href: '/blog/dhan-game-launch-guide/' },
     ],
   },
   {
@@ -1951,7 +1951,7 @@ const allBlogPosts: BlogPost[] = [
     relatedArticles: [
       { label: 'Gold Rummy: App Page & Download Link', href: '/app/gold-rummy/' },
       { label: 'Win Rummy Launch Status: Live URL, APK & Updates', href: '/blog/win-rummy-launch-status/' },
-      { label: 'DhanGame: Release Date, Welcome Bonus & Promo Code', href: '/blog/dhan-game-launch-guide/' },
+      { label: 'DhanGame: Download Link, Welcome Bonus & Promo Code', href: '/blog/dhan-game-launch-guide/' },
     ],
   },
   {
@@ -2491,7 +2491,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: "How Earlier Launches Compare",
         paragraphs: [
-          "For how we recorded other launches, see our [Win Rummy launch status](/blog/win-rummy-launch-status/) and the [Dhan Game launch guide](/blog/dhan-game-launch-guide/). The method is the same each time: record what the app shows, date it, and mark the rest as pending.",
+          "For how we recorded other launches, see our [Win Rummy launch status](/blog/win-rummy-launch-status/) and the [DhanGame download link and bonus guide](/blog/dhan-game-launch-guide/). The method is the same each time: record what the app shows, date it, and mark the rest as pending.",
         ],
       },
       {
@@ -2531,7 +2531,7 @@ const allBlogPosts: BlogPost[] = [
       { label: "Latest Updates", href: "/latest-updates/" },
       { label: "Promo Code Updates", href: "/promo-code-updates/" },
       { label: "Win Rummy Launch Status", href: "/blog/win-rummy-launch-status/" },
-      { label: "Dhan Game Launch Guide", href: "/blog/dhan-game-launch-guide/" },
+      { label: "DhanGame: Download Link, Welcome Bonus & Promo Code", href: "/blog/dhan-game-launch-guide/" },
       { label: "Jaiho Play: App Page", href: "/app/jaiho-play/" },
     ],
   },
