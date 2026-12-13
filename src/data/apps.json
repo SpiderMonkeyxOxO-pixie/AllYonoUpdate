@@ -583,24 +583,24 @@
       "slug": "101z",
       "category": "arcade",
       "featured": false,
-      "description": "101Z is an arcade-style app tracked in the All Yono directory. AllYonoUpdate.com last confirmed a working download link on 7 November 2026; the previously recorded link is currently unreachable (DNS no longer resolves) and is pending a replacement. This page does not host the 101Z APK file.",
+      "description": "101Z is an arcade-style app tracked in the All Yono directory. AllYonoUpdate.com confirmed a working download link on 13 December 2026 after the previous link went dead; the current source is 101z19.com. This page does not host the 101Z APK file.",
       "targetKeyword": "101z apk",
       "softwareVersion": null,
       "fileSize": null,
       "minAndroid": null,
       "rating": null,
-      "updated": "2026-11-07",
+      "updated": "2026-12-13",
       "icon": "/images/games/101z.webp",
-      "apkUrl": "https://101zvip2.com/?code=398LS183AB2&t=1761655152",
+      "apkUrl": "https://101z19.com/?code=398FMU1E4UC&t=1781948650",
       "url": "/app/101z/",
       "faq": [
         {
           "q": "Does AllYonoUpdate.com host the 101Z APK file?",
-          "a": "No. AllYonoUpdate.com catalogs 101Z but never hosts the installer itself; 101zvip2.com is the external source the button points to."
+          "a": "No. AllYonoUpdate.com catalogs 101Z but never hosts the installer itself; 101z19.com is the external source the button points to."
         },
         {
           "q": "Has AllYonoUpdate.com verified 101Z's bonus or referral terms?",
-          "a": "No. We log what 101Z lists, but we don't verify bonus amounts or referral conditions ourselves -- confirm those on 101zvip2.com."
+          "a": "No. We log what 101Z lists, but we don't verify bonus amounts or referral conditions ourselves -- confirm those on 101z19.com."
         },
         {
           "q": "How often is this app record reviewed?",
