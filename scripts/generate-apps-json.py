@@ -2,7 +2,7 @@ import json
 from collections import Counter
 
 old_apps = [
-    ("101Z", "101z", "/images/games/101z.webp", "https://101zvip2.com/?code=398LS183AB2&t=1761655152", "misc"),
+    ("101Z", "101z", "/images/games/101z.webp", "https://101z19.com/?code=398FMU1E4UC&t=1781948650", "misc"),
     ("567 Slots", "567-slots", "/images/games/567-slots.webp", "https://567slots22.com/?code=9UX4YQ28P28&t=1761655076", "slots"),
     ("777 Game", "777game", "/images/games/777game.webp", "https://www.777game0.com/?code=H53SKREANMZ&t=1761878931", "777"),
     ("789 Jackpot", "789-jackpot", "/images/games/789-jackpot.webp", "https://789jackpots789.com/?code=VJJGANTLPWB&t=1761713206", "slots"),

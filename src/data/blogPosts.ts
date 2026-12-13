@@ -5902,15 +5902,15 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'What This Page Tracks',
         paragraphs: [
-          "This is a status check on two separate notices published on this site on 7 November 2026: the recorded download links for 101Z and Bet 213 both stopped resolving. As of this writing, roughly nine days later, neither has a confirmed replacement link. This page exists to give anyone landing on the older 101Z or Bet 213 guide pages a current answer before they try to download either app.",
+          "This is a status check on two separate notices published on this site on 7 November 2026: the recorded download links for 101Z and Bet 213 both stopped resolving. As of this writing, roughly nine days later, neither had a confirmed replacement link. Update, 13 December 2026: 101Z's replacement link has since been confirmed live; Bet 213's has not. This page exists to give anyone landing on the older 101Z or Bet 213 guide pages a current answer before they try to download either app.",
         ],
       },
       {
         heading: 'What Is Confirmed Broken',
         paragraphs: [
-          "101Z: the recorded download domain, 101zvip2.com, fails DNS lookup entirely — not a slow response or an error page, but a domain that does not resolve at all. This was first recorded on 7 November 2026; the link had previously been recorded and presumed working as of a 25 June 2026 check.",
+          "101Z: the recorded download domain, 101zvip2.com, failed DNS lookup entirely — not a slow response or an error page, but a domain that did not resolve at all. This was first recorded on 7 November 2026; the link had previously been recorded and presumed working as of a 25 June 2026 check. Update, 13 December 2026: a replacement link, 101z19.com, has since been confirmed live, and this site's 101Z record now reflects it.",
           "Bet 213: the recorded download domain, bet213.cc, also fails DNS lookup entirely, for the same reason and as of the same 7 November 2026 date. Its link had likewise been recorded and presumed working as of 25 June 2026.",
-          "Both are separate listings with separate publishers — there is nothing to suggest the two outages are connected beyond the coincidence of being recorded on the same date. No replacement link has been confirmed for either app as of this writing.",
+          "Both are separate listings with separate publishers — there is nothing to suggest the two outages are connected beyond the coincidence of being recorded on the same date. Update, 13 December 2026: a replacement link for 101Z, 101z19.com, has since been confirmed live. No replacement link has been confirmed for Bet 213 as of this writing.",
         ],
       },
       {
@@ -5930,7 +5930,7 @@ const allBlogPosts: BlogPost[] = [
     faqs: [
       {
         question: 'Is the 101Z download link working again?',
-        answer: 'Not as of this writing. The recorded domain, 101zvip2.com, still fails DNS lookup entirely, and no replacement link has been confirmed.',
+        answer: 'Yes, as of 13 December 2026. The recorded domain, 101zvip2.com, is no longer current — a replacement link, 101z19.com, was confirmed live on that date, and this site\'s 101Z record has been updated to point to it.',
       },
       {
         question: 'Is the Bet 213 download link working again?',
@@ -5985,7 +5985,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Two Links Broke: 101Z and Bet 213 — Already Reported',
         paragraphs: [
-          "101Z's recorded download domain (101zvip2.com) and Bet 213's recorded domain (bet213.cc) both failed DNS lookup entirely during the 7 November check — not a slow response or an error page, but domains that don't resolve. Both had previously been recorded and presumed working as of the 25 June 2026 batch date.",
+          "101Z's recorded download domain (101zvip2.com) and Bet 213's recorded domain (bet213.cc) both failed DNS lookup entirely during the 7 November check — not a slow response or an error page, but domains that don't resolve. Both had previously been recorded and presumed working as of the 25 June 2026 batch date. Update, 13 December 2026: 101Z's broken domain was later replaced by a confirmed-live link, 101z19.com; this does not change the Bet 213 status reported here.",
           "Both were already written up at the time: dated notices for each app went live on 7 November on the [App Updates](/app-updates/) page, and a dedicated [101Z and Bet 213 status-check post](/blog/101z-bet-213-link-status-november-2026/) followed on 16 November covering both in detail. Nothing new to add here — this section exists only to place them correctly inside the final tally, not to re-report them.",
         ],
       },
