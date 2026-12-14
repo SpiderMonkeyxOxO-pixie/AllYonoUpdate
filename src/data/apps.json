@@ -653,24 +653,28 @@
       "slug": "777game",
       "category": "sevens",
       "featured": false,
-      "description": "777 Game is catalogued under 777-style on this directory, with 777game0.com as its current download source. Nothing here is hosted locally -- this page just records what's publicly listed.",
+      "description": "777 Game is catalogued under 777-style on this directory. Its two recorded addresses, 777game0.com and 777game2.com, redirected to the 123 Rummy site when checked on 14 December 2026, so this page shows no Download button for it. The APK file is not hosted here.",
       "targetKeyword": "777 game apk",
       "softwareVersion": null,
       "fileSize": null,
       "minAndroid": null,
       "rating": null,
-      "updated": "2026-11-07",
+      "updated": "2026-12-14",
       "icon": "/images/games/777game.webp",
-      "apkUrl": "https://www.777game0.com/?code=H53SKREANMZ&t=1761878931",
+      "apkUrl": null,
+      "relatedArticle": {
+        "label": "Why This Link Opens 123 Rummy",
+        "href": "/blog/new-yono-apps-december-2026/"
+      },
       "url": "/app/777game/",
       "faq": [
         {
           "q": "Does AllYonoUpdate.com host the 777 Game APK file?",
-          "a": "No. The APK itself lives at 777game0.com, not on this server -- we only maintain the listing and the link."
+          "a": "No. This site only keeps the listing. There is no Download button at the moment, because both recorded 777 Game addresses open the 123 Rummy site."
         },
         {
           "q": "Has AllYonoUpdate.com verified 777 Game's bonus or referral terms?",
-          "a": "No. Bonus and referral details for 777 Game are set entirely by the platform at 777game0.com, not reviewed or confirmed by us."
+          "a": "No. Any bonus or referral terms for 777 Game are set by the platform and have not been reviewed or confirmed by us."
         },
         {
           "q": "How often is this app record reviewed?",
@@ -750,20 +754,24 @@
       "slug": "bet-213",
       "category": "rummy",
       "featured": false,
-      "description": "Bet 213 is a rummy-style app tracked in the All Yono directory. AllYonoUpdate.com last confirmed a working download link on 7 November 2026; the previously recorded link is currently unreachable (DNS no longer resolves) and is pending a replacement. This page does not host the Bet 213 APK file.",
+      "description": "Bet 213 is a rummy-style app tracked in the All Yono directory. Both recorded addresses, bet213.cc and bet213app.com, had no DNS record when checked on 14 December 2026, and no replacement has been confirmed, so this page shows no Download button. This page does not host the Bet 213 APK file.",
       "targetKeyword": "bet 213 apk",
       "softwareVersion": null,
       "fileSize": null,
       "minAndroid": null,
       "rating": null,
-      "updated": "2026-11-07",
+      "updated": "2026-12-14",
       "icon": "/images/games/bet-213.webp",
-      "apkUrl": "https://www.bet213.cc/?code=2QT8E6SY5R3&t=1761713801",
+      "apkUrl": null,
+      "relatedArticle": {
+        "label": "Bet 213 Link Status, December 2026",
+        "href": "/blog/new-yono-apps-december-2026/"
+      },
       "url": "/app/bet-213/",
       "faq": [
         {
           "q": "Does AllYonoUpdate.com host the Bet 213 APK file?",
-          "a": "No. AllYonoUpdate.com does not host or operate any APK files. The Download button leads directly to Bet 213's own website, not to a file stored here."
+          "a": "No. AllYonoUpdate.com does not host or operate any APK files. This page shows no Download button at the moment, because both recorded Bet 213 addresses are offline."
         },
         {
           "q": "Has AllYonoUpdate.com verified Bet 213's bonus or referral terms?",

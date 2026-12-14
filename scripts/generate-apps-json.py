@@ -4,10 +4,10 @@ from collections import Counter
 old_apps = [
     ("101Z", "101z", "/images/games/101z.webp", "https://101z19.com/?code=398FMU1E4UC&t=1781948650", "misc"),
     ("567 Slots", "567-slots", "/images/games/567-slots.webp", "https://567slots22.com/?code=9UX4YQ28P28&t=1761655076", "slots"),
-    ("777 Game", "777game", "/images/games/777game.webp", "https://www.777game0.com/?code=H53SKREANMZ&t=1761878931", "777"),
+    ("777 Game", "777game", "/images/games/777game.webp", None, "777"),
     ("789 Jackpot", "789-jackpot", "/images/games/789-jackpot.webp", "https://789jackpots789.com/?code=VJJGANTLPWB&t=1761713206", "slots"),
     ("ABC Rummy", "abc-rummy", "/images/games/abc-rummy.webp", "https://www.11abcrummy.com/?code=6X44DU7CVLN&t=1761713732", "rummy"),
-    ("Bet 213", "bet-213", "/images/games/bet-213.webp", "https://www.bet213.cc/?code=2QT8E6SY5R3&t=1761713801", "misc"),
+    ("Bet 213", "bet-213", "/images/games/bet-213.webp", None, "misc"),
     ("Bingo 101", "bingo-101", "/images/games/bingo-101.webp", "https://bingo101n.com/?code=3WFSBEZLPYL&t=1761713889", "arcade"),
     ("Boss Rummy", "boss-rummy", "/images/games/boss-rummy.webp", "https://www.bossrummyr.com/?code=9HFJ28QUSPR&t=1766372532", "rummy"),
     ("Club INR", "club-inr", "/images/games/club-inr.webp", "http://clubinr5.xyz/?code=WZJMGMZ4U1K&t=1761722924", "misc"),

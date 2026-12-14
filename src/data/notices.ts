@@ -25,6 +25,23 @@ export interface Notice {
 
 export const notices: Notice[] = [
   {
+    slug: '777-game-link-opens-123-rummy',
+    status: 'Confirmed',
+    category: 'App Changes',
+    updateType: 'Link Change',
+    publishedDate: 'December 14, 2026',
+    lastReviewedDate: 'December 14, 2026',
+    headline: '777 Game Links Now Open the 123 Rummy Site',
+    summary:
+      'Both addresses recorded for 777 Game, 777game0.com and 777game2.com, redirected to 123rummy2.com when checked on 14 December 2026. No announcement explaining the change has been found, so AllYonoUpdate.com does not know whether it is a rename, a merger or a temporary redirect.',
+    sourceVerified: false,
+    entity: '777 Game',
+    previousState: 'Recorded with a download link at 777game0.com.',
+    currentState: 'Both recorded addresses redirect to the 123 Rummy site. The Download button has been removed from the 777 Game app page.',
+    userAction:
+      'Do not assume a 777 Game account or balance will work in 123 Rummy. If you have money in 777 Game, contact support inside the app you already have.',
+  },
+  {
     slug: 'spin-dost-is-now-live',
     status: 'Confirmed',
     category: 'Game Updates',
@@ -100,15 +117,15 @@ export const notices: Notice[] = [
     category: 'App Changes',
     updateType: 'Broken Link',
     publishedDate: 'November 7, 2026',
-    lastReviewedDate: 'November 7, 2026',
+    lastReviewedDate: 'December 14, 2026',
     headline: 'Bet 213 Download Link No Longer Resolves',
     summary:
       "The recorded Bet 213 download link (bet213.cc) no longer resolves — the domain fails DNS lookup entirely. This record has been updated to reflect the broken link rather than silently showing an outdated URL as current.",
     sourceVerified: false,
     entity: 'Bet 213',
     previousState: 'Download link recorded and presumed working, last checked 25 June 2026.',
-    currentState: 'Download domain (bet213.cc) fails to resolve as of 7 November 2026. No replacement link has been confirmed yet.',
-    userAction: "Do not rely on the Bet 213 link currently shown on this site's app page until this notice is updated with a working replacement. If you have a current, working Bet 213 link, it has not been independently verified by AllYonoUpdate.com.",
+    currentState: 'Download domain (bet213.cc) fails to resolve as of 7 November 2026. A second recorded address, bet213app.com, also had no DNS record on 14 December 2026. No replacement link has been confirmed, and the Download button has been removed from the app page.',
+    userAction: "Wait for this notice to be updated with a working replacement before downloading. If you have a current, working Bet 213 link, it has not been independently verified by AllYonoUpdate.com.",
   },
   {
     slug: 'cash-rummy-is-now-live',

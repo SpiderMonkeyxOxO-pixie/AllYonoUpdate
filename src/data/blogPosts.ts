@@ -5246,6 +5246,7 @@ const allBlogPosts: BlogPost[] = [
     relatedArticles: [
       { label: 'New Yono Games', href: '/new-yono-games/' },
       { label: 'Latest Updates', href: '/latest-updates/' },
+      { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
       { label: 'New Yono Apps, October 2026', href: '/blog/new-yono-apps-october-2026/' },
     ],
   },
@@ -5910,7 +5911,7 @@ const allBlogPosts: BlogPost[] = [
         paragraphs: [
           "101Z: the recorded download domain, 101zvip2.com, failed DNS lookup entirely — not a slow response or an error page, but a domain that did not resolve at all. This was first recorded on 7 November 2026; the link had previously been recorded and presumed working as of a 25 June 2026 check. Update, 13 December 2026: a replacement link, 101z19.com, has since been confirmed live, and this site's 101Z record now reflects it.",
           "Bet 213: the recorded download domain, bet213.cc, also fails DNS lookup entirely, for the same reason and as of the same 7 November 2026 date. Its link had likewise been recorded and presumed working as of 25 June 2026.",
-          "Both are separate listings with separate publishers — there is nothing to suggest the two outages are connected beyond the coincidence of being recorded on the same date. Update, 13 December 2026: a replacement link for 101Z, 101z19.com, has since been confirmed live. No replacement link has been confirmed for Bet 213 as of this writing.",
+          "Both are separate listings with separate publishers — there is nothing to suggest the two outages are connected beyond the coincidence of being recorded on the same date. Update, 13 December 2026: a replacement link for 101Z, 101z19.com, has since been confirmed live. No replacement link has been confirmed for Bet 213 as of this writing. Update, 14 December 2026: both recorded Bet 213 addresses, bet213.cc and bet213app.com, still have no DNS record, and the Bet 213 app page no longer shows a Download button.",
         ],
       },
       {
@@ -6927,6 +6928,79 @@ const allBlogPosts: BlogPost[] = [
       { label: '123 Rummy: App Page & Download Link', href: '/app/123-rummy/' },
       { label: '123 Rummy Launch Status: Live Download Link & Updates', href: '/blog/123-rummy-launch-status/' },
       { label: "VIP Rummy, One Month Later: The Bonus and Promo Code Still Aren't Confirmed", href: '/blog/vip-rummy-one-month-status-check/' },
+    ],
+  },
+  {
+    slug: 'new-yono-apps-december-2026',
+    title: 'New Yono Apps December 2026: Launches and Link Changes',
+    metaDescription: 'One new launch so far in December 2026: Spin Dost. Also: 101Z has a new link, 777 Game now opens 123 Rummy, and both Bet 213 links are down.',
+    h1: 'New Yono Apps in December 2026: What Launched and What Changed',
+    keywords: ['new yono apps december 2026', 'new yono games december 2026', 'new yono app', 'latest yono games', 'yono game update'],
+    publishedDate: '2026-12-14',
+    lastReviewedDate: '2026-12-14',
+    postType: 'launch-status',
+    image: { src: '/images/blog/new-yono-apps-december-2026.webp', alt: 'December calendar with one glowing app tile beside three chain links, the last one broken' },
+    relatedCategoryPath: '/new-yono-games/',
+    sections: [
+      {
+        heading: 'Quick Answer',
+        paragraphs: [
+          'As of 14 December 2026, this directory has recorded one new Yono app this month: Spin Dost, launched on 1 December. Three existing apps also had link changes. 101Z moved to a working address, 777 Game links now open 123 Rummy, and both recorded Bet 213 addresses are offline.',
+        ],
+      },
+      {
+        heading: 'December at a glance',
+        paragraphs: [
+          '• 1 Dec, [Spin Dost](/app/spin-dost/): Launched at 8:00 AM IST.',
+          '• 13 Dec, [101Z](/app/101z/): Dead link replaced with 101z19.com.',
+          '• 14 Dec, [777 Game](/app/777game/): Recorded links found redirecting to 123 Rummy.',
+          '• 14 Dec, [Bet 213](/app/bet-213/): Both recorded addresses found offline.',
+          'For 777 Game and Bet 213, the date is when we ran the check. The change itself may have happened earlier.',
+        ],
+      },
+      {
+        heading: 'New this month: Spin Dost',
+        paragraphs: [
+          'Spin Dost is the only launch in our December record so far. The operator\'s page advertises "over 60+ games" and lists "Two Welcome Bonus" under its offers. We have not tested those claims. Deposit limits, withdrawal limits and the package name are still unconfirmed. The [launch report](/blog/spin-dost-launch-status/) has the full list of open questions.',
+        ],
+      },
+      {
+        heading: '777 Game now opens 123 Rummy',
+        paragraphs: [
+          'We tested two addresses recorded for 777 Game, 777game0.com and 777game2.com. Both sent us to 123rummy2.com, the 123 Rummy site.',
+          'We have seen no announcement explaining it. It could be a rename, a merger or a temporary redirect. Until that is clear, do not assume a 777 Game account or balance will work in 123 Rummy. If you have money in 777 Game, contact support inside the app you already have.',
+        ],
+      },
+      {
+        heading: 'Bet 213 is still offline',
+        paragraphs: [
+          'Neither bet213.cc nor bet213app.com resolves any more, which means the addresses have no active DNS record. We have found no confirmed replacement. Be careful with any "new Bet 213 link" sent to you in a chat.',
+        ],
+      },
+      {
+        heading: '101Z is working again',
+        paragraphs: [
+          'The old address, 101zvip2.com, stopped resolving in November. Its replacement opened normally on 13 December and again on 14 December.',
+        ],
+      },
+      {
+        heading: 'Coming up',
+        paragraphs: [
+          'No further December launch is confirmed in our records. We will add one only when it has a date and a working source. For last month, see the [November record](/blog/new-yono-apps-november-2026/).',
+          'Being listed here is not a recommendation. All of these apps are 18+, and online money games are banned under India\'s Online Gaming Act, 2025.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Which new Yono app launched in December 2026?', answer: 'Spin Dost, on 1 December 2026 at 8:00 AM IST. It is the only December launch in our records as of 14 December.' },
+      { question: 'Why does the 777 Game link open 123 Rummy?', answer: 'Both recorded 777 Game addresses redirected to the 123 Rummy site when we tested them on 14 December 2026. We have found no official explanation.' },
+      { question: 'Is Bet 213 working?', answer: 'The two addresses we have on record did not resolve on 14 December 2026, and we have no confirmed replacement.' },
+      { question: 'What is the new 101Z link?', answer: '101z19.com opened normally when we checked it on 13 and 14 December 2026. The older 101zvip2.com address is offline.' },
+    ],
+    relatedArticles: [
+      { label: 'New Yono Games', href: '/new-yono-games/' },
+      { label: 'New Yono Apps, November 2026', href: '/blog/new-yono-apps-november-2026/' },
+      { label: 'Spin Dost Launch Status', href: '/blog/spin-dost-launch-status/' },
     ],
   },
 ];
