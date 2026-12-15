@@ -3065,6 +3065,7 @@ const allBlogPosts: BlogPost[] = [
       { question: "How often is this guide reviewed?", answer: "This guide is reviewed whenever a meaningful change can be confirmed, so the last-reviewed date reflects the most recent check, not a live, real-time feed." },
     ],
     relatedArticles: [
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: "New Yono Games", href: "/new-yono-games/" },
       { label: "Latest Updates", href: "/latest-updates/" },
       { label: "Jaiho Play: Launch Status", href: "/blog/jaiho-play-launch-status/" },
@@ -5244,6 +5245,7 @@ const allBlogPosts: BlogPost[] = [
       { question: 'How often is this guide reviewed?', answer: 'This guide is reviewed whenever a meaningful change can be confirmed, so the last-reviewed date reflects the most recent check, not a live, real-time feed.' },
     ],
     relatedArticles: [
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: 'New Yono Games', href: '/new-yono-games/' },
       { label: 'Latest Updates', href: '/latest-updates/' },
       { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
@@ -6683,6 +6685,7 @@ const allBlogPosts: BlogPost[] = [
       },
     ],
     relatedArticles: [
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: 'Spin Dost: App Page & Download Link', href: '/app/spin-dost/' },
       { label: 'Yes Spin: App Page & Download Link', href: '/app/yes-spin/' },
       { label: 'Spin Lucky: App Page & Download Link', href: '/app/spin-lucky/' },
@@ -6986,7 +6989,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Coming up',
         paragraphs: [
-          'No further December launch is confirmed in our records. We will add one only when it has a date and a working source. For last month, see the [November record](/blog/new-yono-apps-november-2026/).',
+          'No further December launch is confirmed in our records. We will add one only when it has a date and a working source. Every launch so far this year is listed in [Yono app launches in 2026](/blog/yono-app-launches-2026/). For last month, see the [November record](/blog/new-yono-apps-november-2026/).',
           'Being listed here is not a recommendation. All of these apps are 18+, and online money games are banned under India\'s Online Gaming Act, 2025.',
         ],
       },
@@ -6998,9 +7001,85 @@ const allBlogPosts: BlogPost[] = [
       { question: 'What is the new 101Z link?', answer: '101z19.com opened normally when we checked it on 13 and 14 December 2026. The older 101zvip2.com address is offline.' },
     ],
     relatedArticles: [
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: 'New Yono Games', href: '/new-yono-games/' },
       { label: 'New Yono Apps, November 2026', href: '/blog/new-yono-apps-november-2026/' },
       { label: 'Spin Dost Launch Status', href: '/blog/spin-dost-launch-status/' },
+    ],
+  },
+  {
+    slug: 'yono-app-launches-2026',
+    title: 'Yono App Launches in 2026: Every Date and Link Status',
+    metaDescription: '12 Yono apps launched between 23 July and 1 December 2026. Every launch date and time, and which links still work on 15 December. No new date yet.',
+    h1: 'Every Yono App Launch in 2026: Dates, Times and Link Status',
+    keywords: ['new yono game launch 2026', 'yono app launches 2026', 'yono new game coming soon', 'new yono game launch today', 'upcoming yono games'],
+    publishedDate: '2026-12-15',
+    lastReviewedDate: '2026-12-15',
+    postType: 'launch-status',
+    image: { src: '/images/blog/yono-app-launches-2026.webp', alt: 'A timeline ribbon with twelve app tiles placed along it from July to December' },
+    relatedCategoryPath: '/new-yono-games/',
+    sections: [
+      {
+        heading: 'Quick Answer',
+        paragraphs: [
+          'This directory recorded 12 Yono app launches between 23 July and 1 December 2026. The latest was Spin Dost on 1 December at 8:00 AM IST. As of 15 December no new launch date has been announced, and all 12 download links opened when we checked them that morning.',
+        ],
+      },
+      {
+        heading: 'All 12 launches',
+        paragraphs: [
+          '• 23 Jul, [DhanGame](/app/dhan-game/): Slots, 8:00 to 9:00 AM IST. Link opens.',
+          '• 29 Jul, [Win Rummy](/app/win-rummy/): Rummy, 7:00 to 8:00 AM IST. Link opens.',
+          '• 19 Aug, [Gold Rummy](/app/gold-rummy/): Rummy, 8:00 to 9:00 AM IST. Link opens.',
+          '• 9 Sep, [Money Rummy](/app/money-rummy/): Rummy, 8:00 to 9:00 AM IST. Link opens.',
+          '• 30 Sep, [Jeet Spin](/app/jeet-spin/): Spin, time not recorded. Link opens.',
+          '• 15 Oct, [Jaiho Play](/app/jaiho-play/): Rummy, from 8:00 AM IST. Link opens, now forwards to a new address.',
+          '• 20 Oct, [VIP Rummy](/app/vip-rummy/): Rummy, from 8:00 AM IST. Link opens.',
+          '• 30 Oct, [Spin Rummy](/app/spin-rummy/): Rummy, 8:00 AM IST. Link opens.',
+          '• 5 Nov, [Cash Rummy](/app/cash-rummy/): Rummy, 8:00 AM IST. Link opens.',
+          '• 16 Nov, [123 Rummy](/app/123-rummy/): Rummy, 8:00 AM IST. Link opens.',
+          '• 23 Nov, [Rush Gala](/app/rush-gala/): Slots, 8:00 AM IST. Link opens.',
+          '• 1 Dec, [Spin Dost](/app/spin-dost/): Spin, 8:00 AM IST. Link opens.',
+          'Win Rummy\'s date marks when it was added to the directory. Its website was already online before that.',
+          '"Link opens" means the download page loaded on 15 December 2026 and showed the app\'s own name. It does not mean we checked the APK file.',
+        ],
+      },
+      {
+        heading: 'How the launches have been spaced',
+        paragraphs: [
+          '• Eight rummy apps, two slots, two spin. Rummy dominated the year\'s launches.',
+          '• Morning releases. Every launch with a recorded time went live between 7:00 and 9:00 AM IST, and the last seven all went live at 8:00 AM.',
+          '• Gaps got shorter. Gold Rummy, Money Rummy and Jeet Spin each came 21 days after the launch before. From mid-October the wait fell to between 5 and 11 days.',
+          '• The current wait is longer. On 15 December it has been 14 days since Spin Dost, the longest gap since Jeet Spin to Jaiho Play (15 days).',
+          'A longer gap does not mean a launch is close. The pattern describes what has happened, not what an operator has promised.',
+        ],
+      },
+      {
+        heading: 'How to know when the next one is coming',
+        paragraphs: [
+          'Recent launches were announced between one and six days early, with a date and an 8:00 AM time, before any download link was public. When a new date has been confirmed, this site has given it its own launch post, and the app appears on the [new Yono games page](/new-yono-games/) once it is listed.',
+          'Until then, treat any "new Yono game" link without a confirmed date with care. Our monthly editions record what actually launched: [October](/blog/new-yono-apps-october-2026/), [November](/blog/new-yono-apps-november-2026/) and [December](/blog/new-yono-apps-december-2026/).',
+        ],
+      },
+      {
+        heading: 'Links that changed after launch',
+        paragraphs: [
+          'Jaiho Play\'s recorded address, jaihogo.com, now forwards to jaihorefer99.com. That is the only one of the 12 that moved. For apps from before July whose links stopped working, see the [December edition](/blog/new-yono-apps-december-2026/).',
+          'Being listed here is not a recommendation. All of these apps are 18+, and online money games are banned under India\'s Online Gaming Act, 2025.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'When is the next Yono game launching?', answer: 'No date has been announced as of 15 December 2026. When one is confirmed, it gets its own launch post on this site.' },
+      { question: 'What was the last new Yono app?', answer: 'Spin Dost, launched on 1 December 2026 at 8:00 AM IST.' },
+      { question: 'How many Yono apps launched in 2026?', answer: 'This directory recorded 12 launches from 23 July to 1 December 2026. It has no launch records from before July.' },
+      { question: 'What time do new Yono games launch?', answer: 'Every launch with a recorded time went live between 7:00 and 9:00 AM IST, and the last seven were at 8:00 AM.' },
+      { question: 'Are all 2026 Yono launch links still working?', answer: 'All 12 opened on 15 December 2026. Jaiho Play\'s link now forwards to a new address.' },
+    ],
+    relatedArticles: [
+      { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
+      { label: 'Spin Dost Launch Status', href: '/blog/spin-dost-launch-status/' },
+      { label: 'New Yono Games', href: '/new-yono-games/' },
     ],
   },
 ];
