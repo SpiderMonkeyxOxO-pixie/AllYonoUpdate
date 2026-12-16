@@ -6940,7 +6940,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'New Yono Apps in December 2026: What Launched and What Changed',
     keywords: ['new yono apps december 2026', 'new yono games december 2026', 'new yono app', 'latest yono games', 'yono game update'],
     publishedDate: '2026-12-14',
-    lastReviewedDate: '2026-12-14',
+    lastReviewedDate: '2026-12-16',
     postType: 'launch-status',
     image: { src: '/images/blog/new-yono-apps-december-2026.webp', alt: 'December calendar with one glowing app tile beside three chain links, the last one broken' },
     relatedCategoryPath: '/new-yono-games/',
@@ -6989,13 +6989,13 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Coming up',
         paragraphs: [
-          'No further December launch is confirmed in our records. We will add one only when it has a date and a working source. Every launch so far this year is listed in [Yono app launches in 2026](/blog/yono-app-launches-2026/). For last month, see the [November record](/blog/new-yono-apps-november-2026/).',
+          'One more December launch is scheduled: [KKK Rummy](/blog/kkk-rummy-launch-status/), set for 21 December 2026 at 8:00 AM IST. We recorded that date on 16 December; no download link has been confirmed yet. We add a launch to the list above only once it has gone live with a working source. Every launch so far this year is listed in [Yono app launches in 2026](/blog/yono-app-launches-2026/). For last month, see the [November record](/blog/new-yono-apps-november-2026/).',
           'Being listed here is not a recommendation. All of these apps are 18+, and online money games are banned under India\'s Online Gaming Act, 2025.',
         ],
       },
     ],
     faqs: [
-      { question: 'Which new Yono app launched in December 2026?', answer: 'Spin Dost, on 1 December 2026 at 8:00 AM IST. It is the only December launch in our records as of 14 December.' },
+      { question: 'Which new Yono app launched in December 2026?', answer: 'Spin Dost, on 1 December 2026 at 8:00 AM IST. It is the only December launch so far; KKK Rummy is scheduled for 21 December at 8:00 AM IST.' },
       { question: 'Why does the 777 Game link open 123 Rummy?', answer: 'Both recorded 777 Game addresses redirected to the 123 Rummy site when we tested them on 14 December 2026. We have found no official explanation.' },
       { question: 'Is Bet 213 working?', answer: 'The two addresses we have on record did not resolve on 14 December 2026, and we have no confirmed replacement.' },
       { question: 'What is the new 101Z link?', answer: '101z19.com opened normally when we checked it on 13 and 14 December 2026. The older 101zvip2.com address is offline.' },
