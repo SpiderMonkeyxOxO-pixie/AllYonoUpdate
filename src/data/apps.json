@@ -10,6 +10,50 @@
   },
   "apps": [
     {
+      "id": "kkk-rummy",
+      "name": "KKK Rummy",
+      "slug": "kkk-rummy",
+      "category": "rummy",
+      "featured": true,
+      "tag": "COMING SOON",
+      "description": "KKK Rummy is a new gaming app due to go live on 21 December 2026 at 8:00 AM IST. Its download link, operator, bonus and game list have not been published, so this record holds only the launch date for now.",
+      "targetKeyword": "kkk rummy apk",
+      "softwareVersion": null,
+      "fileSize": null,
+      "minAndroid": null,
+      "rating": null,
+      "updated": "2026-12-16",
+      "icon": "/images/games/kkk-rummy.jpg",
+      "apkUrl": null,
+      "url": "/app/kkk-rummy/",
+      "faq": [
+        {
+          "q": "Can I download KKK Rummy today?",
+          "a": "Not yet. The launch is set for 21 December 2026 at 8:00 AM IST and no download link has been published. The link goes on this record once the app is live and the link opens."
+        },
+        {
+          "q": "Does AllYonoUpdate.com host the KKK Rummy APK?",
+          "a": "No. This site never stores APK files. After launch, the Download button will point to KKK Rummy's own site."
+        },
+        {
+          "q": "Is there a confirmed KKK Rummy bonus or promo code?",
+          "a": "No. Nothing of the kind has been announced before launch, so there is nothing to check yet."
+        },
+        {
+          "q": "Why is KKK Rummy listed under rummy?",
+          "a": "Because of its name. The game list is not confirmed, and the app's icon also shows slot reels, so the category may change after launch."
+        },
+        {
+          "q": "How often is this app record reviewed?",
+          "a": "This record is reviewed whenever a meaningful change can be confirmed, so the last-checked date reflects the most recent catalog check, not a live, real-time feed."
+        }
+      ],
+      "relatedArticle": {
+        "label": "Read the KKK Rummy Launch Countdown",
+        "href": "/blog/kkk-rummy-launch-status/"
+      }
+    },
+    {
       "id": "spin-dost",
       "name": "Spin Dost",
       "slug": "spin-dost",

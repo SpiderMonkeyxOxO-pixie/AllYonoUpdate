@@ -7010,11 +7010,11 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'yono-app-launches-2026',
     title: 'Yono App Launches in 2026: Every Date and Link Status',
-    metaDescription: '12 Yono apps launched between 23 July and 1 December 2026. Every launch date and time, and which links still work on 15 December. No new date yet.',
+    metaDescription: '12 Yono apps launched between 23 July and 1 December 2026. Every launch date and time, and which links still work on 15 December. Next up: KKK Rummy, 21 December.',
     h1: 'Every Yono App Launch in 2026: Dates, Times and Link Status',
     keywords: ['new yono game launch 2026', 'yono app launches 2026', 'yono new game coming soon', 'new yono game launch today', 'upcoming yono games'],
     publishedDate: '2026-12-15',
-    lastReviewedDate: '2026-12-15',
+    lastReviewedDate: '2026-12-16',
     postType: 'launch-status',
     image: { src: '/images/blog/yono-app-launches-2026.webp', alt: 'A timeline ribbon with twelve app tiles placed along it from July to December' },
     relatedCategoryPath: '/new-yono-games/',
@@ -7022,7 +7022,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Quick Answer',
         paragraphs: [
-          'This directory recorded 12 Yono app launches between 23 July and 1 December 2026. The latest was Spin Dost on 1 December at 8:00 AM IST. As of 15 December no new launch date has been announced, and all 12 download links opened when we checked them that morning.',
+          'This directory recorded 12 Yono app launches between 23 July and 1 December 2026. The latest was Spin Dost on 1 December at 8:00 AM IST. All 12 download links opened when we checked them on the morning of 15 December. On 16 December we recorded the next date: KKK Rummy, 21 December at 8:00 AM IST.',
         ],
       },
       {
@@ -7058,6 +7058,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'How to know when the next one is coming',
         paragraphs: [
           'Recent launches were announced between one and six days early, with a date and an 8:00 AM time, before any download link was public. When a new date has been confirmed, this site has given it its own launch post, and the app appears on the [new Yono games page](/new-yono-games/) once it is listed.',
+          'Next launch announced: KKK Rummy, 21 December 2026, 8:00 AM IST. Its [launch post](/blog/kkk-rummy-launch-status/) lists what is known so far, which is little beyond the date.',
           'Until then, treat any "new Yono game" link without a confirmed date with care. Our monthly editions record what actually launched: [October](/blog/new-yono-apps-october-2026/), [November](/blog/new-yono-apps-november-2026/) and [December](/blog/new-yono-apps-december-2026/).',
         ],
       },
@@ -7070,7 +7071,7 @@ const allBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: 'When is the next Yono game launching?', answer: 'No date has been announced as of 15 December 2026. When one is confirmed, it gets its own launch post on this site.' },
+      { question: 'When is the next Yono game launching?', answer: 'KKK Rummy is due on 21 December 2026 at 8:00 AM IST, a date we recorded on 16 December. No download link has been published yet.' },
       { question: 'What was the last new Yono app?', answer: 'Spin Dost, launched on 1 December 2026 at 8:00 AM IST.' },
       { question: 'How many Yono apps launched in 2026?', answer: 'This directory recorded 12 launches from 23 July to 1 December 2026. It has no launch records from before July.' },
       { question: 'What time do new Yono games launch?', answer: 'Every launch with a recorded time went live between 7:00 and 9:00 AM IST, and the last seven were at 8:00 AM.' },
@@ -7079,6 +7080,68 @@ const allBlogPosts: BlogPost[] = [
     relatedArticles: [
       { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
       { label: 'Spin Dost Launch Status', href: '/blog/spin-dost-launch-status/' },
+      { label: 'New Yono Games', href: '/new-yono-games/' },
+    ],
+  },
+  {
+    slug: 'kkk-rummy-launch-status',
+    title: 'KKK Rummy Launch Date: 21 December 2026 at 8:00 AM IST',
+    metaDescription: 'KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. No download link yet, and its bonus, promo code and game list are still unconfirmed.',
+    h1: 'KKK Rummy Launches 21 December 2026: Countdown and What Is Still Unknown',
+    keywords: ['kkk rummy', 'kkk rummy app', 'kkk rummy apk', 'kkk rummy launch date', 'kkk rummy download'],
+    publishedDate: '2026-12-16',
+    lastReviewedDate: '2026-12-16',
+    postType: 'launch-status',
+    image: { src: '/images/blog/kkk-rummy-launch-status.jpg', alt: 'KKK Rummy app icon beside its launch time, 21 December 2026 at 8:00 AM IST' },
+    relatedCategoryPath: '/app/kkk-rummy/',
+    sections: [
+      {
+        heading: 'When does KKK Rummy launch?',
+        paragraphs: [
+          'KKK Rummy is due to go live on Monday, 21 December 2026 at 8:00 AM IST. We logged the date on 16 December, five days ahead. Beyond the name, the date and the app icon, nothing has been published that we can check.',
+          '• Launch: 21 December 2026, 8:00 AM IST',
+          '• Download link: none published',
+          '• Website or domain: not known',
+          '• Welcome bonus and promo code: none announced',
+          '• Games offered: not confirmed',
+          '• Operator: not named',
+          '• Last checked: 16 December 2026',
+        ],
+      },
+      {
+        heading: 'Is it only a rummy app?',
+        paragraphs: [
+          'We cannot say yet. The name points to rummy, and that is why it sits under rummy in our [app directory](/app/kkk-rummy/). Its icon, though, puts the word RUMMY on slot-machine reels, so the game list may turn out wider. We will record the games once the app is out and we can open it.',
+        ],
+      },
+      {
+        heading: 'Can I download KKK Rummy now?',
+        paragraphs: [
+          'No. There is no official link before launch day. If someone shares a "KKK Rummy APK" in a chat or group before 21 December, it did not come from a source we can confirm. When the app goes live and its link opens, we will add it to the [KKK Rummy app page](/app/kkk-rummy/) and update this post.',
+        ],
+      },
+      {
+        heading: 'Where it fits in this year\'s launches',
+        paragraphs: [
+          'KKK Rummy would be the 13th launch in our 2026 record, 20 days after Spin Dost went live on 1 December. Like the recent launches before it, it is set for 8:00 AM. The full list is in [Yono app launches in 2026](/blog/yono-app-launches-2026/).',
+        ],
+      },
+      {
+        heading: 'Before you play',
+        paragraphs: [
+          'This page records a launch date. It is not a recommendation, and AllYonoUpdate.com does not run or host KKK Rummy. Apps like this are 18+, and online money games are banned under India\'s Online Gaming Act, 2025.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'When is KKK Rummy launching?', answer: 'On 21 December 2026 at 8:00 AM IST.' },
+      { question: 'Is there a KKK Rummy download link?', answer: 'Not yet. None had been published when we checked on 16 December 2026.' },
+      { question: 'Does KKK Rummy have a bonus or promo code?', answer: 'None has been announced. We will only list one after launch, once it can be checked.' },
+      { question: 'What games will KKK Rummy have?', answer: 'That is not confirmed. The name suggests rummy, but its icon also shows slot reels.' },
+    ],
+    relatedArticles: [
+      { label: 'KKK Rummy: App Page', href: '/app/kkk-rummy/' },
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: 'New Yono Games', href: '/new-yono-games/' },
     ],
   },
