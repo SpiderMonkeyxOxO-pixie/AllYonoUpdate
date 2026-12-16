@@ -7086,7 +7086,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'kkk-rummy-launch-status',
     title: 'KKK Rummy Launch Date: 21 December 2026 at 8:00 AM IST',
-    metaDescription: 'KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. No download link yet, and its bonus, promo code and game list are still unconfirmed.',
+    metaDescription: 'KKK Rummy launch: 8:00 AM IST, Monday 21 December 2026. No download link yet, and its bonus, promo code and game list are still unconfirmed.',
     h1: 'KKK Rummy Launches 21 December 2026: Countdown and What Is Still Unknown',
     keywords: ['kkk rummy', 'kkk rummy app', 'kkk rummy apk', 'kkk rummy launch date', 'kkk rummy download'],
     publishedDate: '2026-12-16',
