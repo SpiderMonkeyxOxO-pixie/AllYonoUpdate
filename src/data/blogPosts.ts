@@ -7009,16 +7009,22 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: 'yono-app-launches-2026',
-    title: 'Yono App Launches in 2026: Every Date and Link Status',
-    metaDescription: '12 Yono apps launched between 23 July and 1 December 2026. Every launch date and time, and which links still work on 15 December. Next up: KKK Rummy, 21 December.',
-    h1: 'Every Yono App Launch in 2026: Dates, Times and Link Status',
+    title: 'New Yono Game Coming Soon? Every 2026 Launch Date',
+    metaDescription: 'Next new Yono game: KKK Rummy, 21 December 2026 at 8 AM IST. Plus all 12 Yono launches since July, with dates, times and link status.',
+    h1: 'New Yono Games in 2026: What\'s Coming Soon and Every Launch So Far',
     keywords: ['new yono game launch 2026', 'yono app launches 2026', 'yono new game coming soon', 'new yono game launch today', 'upcoming yono games'],
     publishedDate: '2026-12-15',
-    lastReviewedDate: '2026-12-16',
+    lastReviewedDate: '2026-12-17',
     postType: 'launch-status',
     image: { src: '/images/blog/yono-app-launches-2026.webp', alt: 'A timeline ribbon with twelve app tiles placed along it from July to December' },
     relatedCategoryPath: '/new-yono-games/',
     sections: [
+      {
+        heading: 'Coming soon',
+        paragraphs: [
+          'The next new Yono game in our records is KKK Rummy, set for Monday, 21 December 2026 at 8:00 AM IST. That date is all that has been confirmed: no download link, bonus or game list has been published. Its [launch status post](/blog/kkk-rummy-launch-status/) will change when the link goes live. No other upcoming Yono launch in our records has a date yet.',
+        ],
+      },
       {
         heading: 'Quick Answer',
         paragraphs: [
@@ -7071,7 +7077,7 @@ const allBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: 'When is the next Yono game launching?', answer: 'KKK Rummy is due on 21 December 2026 at 8:00 AM IST, a date we recorded on 16 December. No download link has been published yet.' },
+      { question: 'Which new Yono game is coming soon?', answer: 'KKK Rummy, due on 21 December 2026 at 8:00 AM IST. No download link has been published yet, and no other upcoming launch in our records has a date.' },
       { question: 'What was the last new Yono app?', answer: 'Spin Dost, launched on 1 December 2026 at 8:00 AM IST.' },
       { question: 'How many Yono apps launched in 2026?', answer: 'This directory recorded 12 launches from 23 July to 1 December 2026. It has no launch records from before July.' },
       { question: 'What time do new Yono games launch?', answer: 'Every launch with a recorded time went live between 7:00 and 9:00 AM IST, and the last seven were at 8:00 AM.' },
