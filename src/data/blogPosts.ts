@@ -30,7 +30,7 @@ const allBlogPosts: BlogPost[] = [
     publishedDate: '2026-09-29',
     lastReviewedDate: '2026-11-04',
     image: { src: '/images/blog/jeet-spin-app.webp', alt: 'Jeet Spin App: Launch Date, Download Status & What We Know So Far — featured guide graphic' },
-    relatedCategoryPath: '/jeet-spin/',
+    relatedCategoryPath: '/app/jeet-spin/',
     postType: 'launch-status',
     sections: [
       {
