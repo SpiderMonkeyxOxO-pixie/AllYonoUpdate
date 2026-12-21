@@ -25,6 +25,25 @@ export interface Notice {
 
 export const notices: Notice[] = [
   {
+    slug: 'kkk-rummy-is-now-live',
+    status: 'Confirmed',
+    category: 'Game Updates',
+    updateType: 'Platform Launch',
+    publishedDate: 'December 21, 2026',
+    lastReviewedDate: 'December 21, 2026',
+    headline: 'KKK Rummy Has Launched',
+    summary:
+      'KKK Rummy went live at 8:00 AM IST on 21 December 2026 and now has a download link in the All Yono directory. The link opens a page branded Saga Slots, which the operator confirmed is the KKK Rummy link. Its operator, game list, bonus, deposit and withdrawal terms have not been confirmed by AllYonoUpdate.com.',
+    sourceLabel: 'sagaslots22.com',
+    sourceUrl: 'https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392',
+    sourceVerified: false,
+    entity: 'KKK Rummy',
+    previousState: 'Launch date set for 21 December 2026, 8:00 AM IST, with no download link published.',
+    currentState: 'Launched. The app page and directory record now carry its download link.',
+    userAction:
+      'Use the KKK Rummy app page for the link. Treat its games, bonus, deposit and withdrawal terms as unknown until we confirm them.',
+  },
+  {
     slug: '777-game-link-opens-123-rummy',
     status: 'Confirmed',
     category: 'App Changes',
