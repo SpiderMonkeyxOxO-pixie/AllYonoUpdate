@@ -5421,7 +5421,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'How to Download Cash Rummy Safely',
         paragraphs: [
-          'Download here: [Cash Rummy official link](https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345). Confirm the link matches the one recorded on this site and that permissions requested look reasonable.',
+          'Download here: [Cash Rummy official link](/go/cash-rummy). Confirm the link matches the one recorded on this site and that permissions requested look reasonable.',
         ],
       },
       {
@@ -5495,7 +5495,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: "What Was Stated at Launch vs. What's Confirmed Today",
         paragraphs: [
-          "Download link — 5 November: confirmed, live at cashrummy99.com with the referral-tracking link https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345. 20 November: unchanged, the same URL is still the catalog's recorded apkUrl.",
+          "Download link — 5 November: confirmed, live at cashrummy99.com with a referral-tracking link. 20 November: unchanged, the same URL is still the catalog's recorded apkUrl.",
           "Welcome bonus — 5 November: ₹50–500, per the app's own listing, not independently verified. 20 November: identical figure, still unverified — no new disclosure, no revision.",
           "Minimum withdrawal — 5 November: ₹100, per the app's own listing. 20 November: unchanged, same figure.",
           "Last-updated date — The catalog entry was touched once after launch, on 7 November, during a portfolio-wide recheck of download links across the catalog, not a Cash Rummy-specific revision. As of 20 November, that's 13 days with no further check recorded.",
@@ -6894,7 +6894,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: "What Was Stated at Launch vs. What's Confirmed Today",
         paragraphs: [
-          "Download link — 16 November: confirmed live at 123rummy2.com with a referral-tracking parameter. 9 December: unchanged, the same URL (https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556) is still the catalog's recorded link, and still resolves (reconfirmed working today).",
+          "Download link — 16 November: confirmed live at 123rummy2.com with a referral-tracking parameter. 9 December: unchanged, the same URL is still the catalog's recorded link, and still resolves (reconfirmed working today).",
           "Promo code — 16 November: not yet available. 9 December: no separate promo code exists — the download link's own referral code (HT9PS5WTMED) is the same code actively shared on AllYonoUpdate's Telegram channel.",
           "Welcome bonus — 16 November: not yet announced. 9 December: confirmed to exist, but randomly assigned per player rather than a fixed amount — no single figure applies to every sign-up.",
           "APK specs (version, package ID, file size, minimum Android) — 16 November: not yet independently confirmed. 9 December: still blank across all four fields.",

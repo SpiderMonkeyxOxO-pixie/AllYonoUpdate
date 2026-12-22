@@ -50,7 +50,9 @@ function escapeHtml(text: string): string {
 // Paragraphs may contain simple [label](/path/) links for inline internal linking.
 function renderInline(text: string): string {
   return escapeHtml(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_match, label, url) => (
-    isLiveLink(url)
+    url.startsWith('/go/')
+      ? `<a href="${url}" target="_blank" rel="nofollow sponsored noopener noreferrer" class="font-semibold text-brand-accent-strong hover:underline">${label}</a>`
+      : isLiveLink(url)
       ? `<a href="${url}" class="font-semibold text-brand-accent-strong hover:underline">${label}</a>`
       : label
   ));

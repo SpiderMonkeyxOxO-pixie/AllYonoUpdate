@@ -35,7 +35,7 @@ export const notices: Notice[] = [
     summary:
       'KKK Rummy went live at 8:00 AM IST on 21 December 2026 and now has a download link in the All Yono directory. The link opens a page branded Saga Slots, which the operator confirmed is the KKK Rummy link. Its operator, game list, bonus, deposit and withdrawal terms have not been confirmed by AllYonoUpdate.com.',
     sourceLabel: 'sagaslots22.com',
-    sourceUrl: 'https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392',
+    sourceUrl: '/go/saga-slots',
     sourceVerified: false,
     entity: 'KKK Rummy',
     previousState: 'Launch date set for 21 December 2026, 8:00 AM IST, with no download link published.',
@@ -70,8 +70,8 @@ export const notices: Notice[] = [
     headline: 'Spin Dost Is Now Live',
     summary:
       "Spin Dost launched on 1 December 2026 at 8:00 AM IST as a new real-money gaming app on the Yono network and has joined the All Yono directory with a recorded download link. Its game type, welcome bonus, minimum deposit, and minimum withdrawal have not yet been independently confirmed by AllYonoUpdate.com.",
-    sourceLabel: 'spindostagenthub.me',
-    sourceUrl: 'https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073',
+    sourceLabel: 'Spin Dost download link',
+    sourceUrl: '/go/spindost',
     sourceVerified: false,
     entity: 'Spin Dost',
     previousState: 'Scheduled to launch 1 December 2026; not yet listed with a working download link.',
@@ -89,7 +89,7 @@ export const notices: Notice[] = [
     summary:
       "Rush Gala launched on 23 November 2026 at 8:00 AM IST as a new real-money multi-game casino-style app (slots, fishing, fly, and roulette) on the Yono network and has joined the All Yono directory with a recorded download link. The operator's own listing cites a Rs.50-500 random welcome bonus, a Rs.50-100 minimum deposit, and a Rs.100 minimum withdrawal; AllYonoUpdate.com has not independently verified any of these figures.",
     sourceLabel: 'rushgala.club',
-    sourceUrl: 'https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331',
+    sourceUrl: '/go/rush-gala',
     sourceVerified: false,
     entity: 'Rush Gala',
     previousState: 'Scheduled to launch 23 November 2026; not yet listed with a working download link.',
@@ -107,7 +107,7 @@ export const notices: Notice[] = [
     summary:
       "123 Rummy launched on 16 November 2026 at 8:00 AM IST as a new real-money rummy app on the Yono network and has joined the All Yono directory with a recorded download link. No welcome bonus or promo code has been announced at launch, and AllYonoUpdate.com has not independently verified any bonus or referral terms.",
     sourceLabel: '123rummy2.com',
-    sourceUrl: 'https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556',
+    sourceUrl: '/go/123-rummy',
     sourceVerified: false,
     entity: '123 Rummy',
     previousState: 'Scheduled to launch 16 November 2026; not yet listed with a working download link.',
@@ -157,7 +157,7 @@ export const notices: Notice[] = [
     summary:
       "Cash Rummy launched on 5 November 2026 at 8:00 AM IST as a 10-game platform on the Yono network (Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette) and has joined the All Yono directory with a recorded download link at cashrummy99.com. The app's own listing states a ₹50-500 welcome bonus and ₹100 minimum withdrawal, neither independently verified by AllYonoUpdate.com.",
     sourceLabel: 'cashrummy99.com',
-    sourceUrl: 'https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345',
+    sourceUrl: '/go/cash-rummy',
     sourceVerified: false,
     entity: 'Cash Rummy',
     previousState: 'Not yet listed in the All Yono directory.',
@@ -175,7 +175,7 @@ export const notices: Notice[] = [
     summary:
       "Spin Rummy launched on 30 October 2026 at 8:00 AM IST and has joined the All Yono directory with a recorded download link at spinrummy.cx. The homepage launch countdown has been removed now that the app is available. AllYonoUpdate.com has not independently verified any bonus, welcome offer, or promo code for the platform, and does not host the Spin Rummy APK file.",
     sourceLabel: 'spinrummy.cx',
-    sourceUrl: 'https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810',
+    sourceUrl: '/go/spin-rummy',
     sourceVerified: false,
     entity: 'Spin Rummy',
     previousState: 'Scheduled to launch on 30 October 2026 at 8:00 AM IST, with no download link, welcome bonus, or promo code recorded.',
@@ -193,7 +193,7 @@ export const notices: Notice[] = [
     summary:
       "VIP Rummy launched on 20 October 2026 from 8:00 AM IST and has joined the All Yono directory with a recorded download link at viprummy6.com. The homepage launch countdown has been removed now that the app is available. AllYonoUpdate.com has not independently verified any bonus, welcome offer, or promo code shown on the platform's own website, and does not host the VIP Rummy APK file.",
     sourceLabel: 'viprummy6.com',
-    sourceUrl: 'https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153',
+    sourceUrl: '/go/vip-rummy',
     sourceVerified: false,
     entity: 'VIP Rummy',
     previousState: 'Scheduled to launch on 20 October 2026 at 8:00 AM IST, with no download link, welcome bonus, or promo code recorded.',
