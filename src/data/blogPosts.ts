@@ -5929,7 +5929,7 @@ const allBlogPosts: BlogPost[] = [
     faqs: [
       {
         question: 'Is the 101Z download link working again?',
-        answer: 'Yes, as of 13 December 2026. The recorded domain, 101zvip2.com, is no longer current — a replacement link, 101z19.com, was confirmed live on that date, and this site\'s 101Z record has been updated to point to it.',
+        answer: 'Yes, as of 13 December 2026. The recorded domain, 101zvip2.com, is no longer current — a replacement link, 101z19.com, was confirmed live on that date, and this site\'s 101Z record has been updated to point to it. Update, 23 December 2026: since 22 December the 101Z button opens 101z18.com instead.',
       },
       {
         question: 'Is the Bet 213 download link working again?',

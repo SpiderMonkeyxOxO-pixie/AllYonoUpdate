@@ -120,15 +120,15 @@ export const notices: Notice[] = [
     category: 'App Changes',
     updateType: 'Link Restored',
     publishedDate: 'November 7, 2026',
-    lastReviewedDate: 'December 13, 2026',
+    lastReviewedDate: 'December 23, 2026',
     headline: '101Z Download Link Restored',
     summary:
       "The recorded 101Z download link (101zvip2.com) stopped resolving on 7 November 2026. A replacement link, 101z19.com, was confirmed live on 13 December 2026, and this site's 101Z record has been updated accordingly.",
     sourceVerified: false,
     entity: '101Z',
     previousState: 'Download domain (101zvip2.com) failed to resolve as of 7 November 2026. No replacement link had been confirmed.',
-    currentState: 'A replacement download link, 101z19.com, was confirmed live on 13 December 2026. This site\'s 101Z app page now points to it.',
-    userAction: "Use the 101Z link currently shown on this site's app page, which now points to the confirmed-live replacement (101z19.com). AllYonoUpdate.com has not independently verified any bonus, deposit, or withdrawal terms shown on the operator's own site.",
+    currentState: 'Since 22 December 2026, the Download button on this site\'s 101Z app page opens 101z18.com. From 13 December 2026 until then it opened 101z19.com, a replacement confirmed live on that date.',
+    userAction: "Use the 101Z link currently shown on this site's app page, which has opened 101z18.com since 22 December 2026 (101z19.com from 13 December before that). AllYonoUpdate.com has not independently verified any bonus, deposit, or withdrawal terms shown on the operator's own site.",
   },
   {
     slug: 'bet-213-download-link-unreachable',
