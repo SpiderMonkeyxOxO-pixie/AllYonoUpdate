@@ -152,8 +152,8 @@ meta = {
     "baseUrl": "https://allyonoupdate.com",
     "compliance": {
         "ageNotice": "This page is intended for users aged 18 and older.",
-        "restrictedStates": "Some apps listed here are not available in certain Indian states, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This page does not state that any specific app is legal or illegal in your location, so check your state's current regulations before downloading or using any app listed here.",
-        "disclaimer": "AllYonoUpdate.com does not host, develop, or operate any of the apps listed in this directory. Every Download button leads directly to the platform's own website, and AllYonoUpdate.com has not independently verified any bonus, code, referral, or reward claim shown on third-party platforms. This directory never uses winning, earning, or real-money promotional language. AllYonoUpdate.com and the apps listed in this directory are not affiliated with SBI YONO or the State Bank of India — \"Yono\" here refers to the gaming apps listed in this directory, not the SBI banking application.",
+        "restrictedStates": "Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance, and advertising them is also an offence. Apps are listed here for information only, not as an invitation to play for money.",
+        "disclaimer": "AllYonoUpdate.com does not host, develop, or operate any of the apps listed in this directory. Each Download button leads to an outside download site (for a few apps, another app's site, as noted on that app's page), and AllYonoUpdate.com has not independently verified any bonus, code, referral, or reward claim shown on third-party platforms. This directory never uses winning, earning, or real-money promotional language. AllYonoUpdate.com and the apps listed in this directory are not affiliated with SBI YONO or the State Bank of India — \"Yono\" here refers to the gaming apps listed in this directory, not the SBI banking application.",
     },
 }
 

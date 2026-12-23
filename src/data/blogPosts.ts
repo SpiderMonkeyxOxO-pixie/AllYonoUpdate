@@ -28,7 +28,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Jeet Spin App: Live Download Link and What We Know So Far',
     keywords: ['jeet spin app', 'jeet spin app download', 'jeet spin apk', 'jeetspin12.com'],
     publishedDate: '2026-09-29',
-    lastReviewedDate: '2026-11-04',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/jeet-spin-app.webp', alt: 'Jeet Spin App: Launch Date, Download Status & What We Know So Far — featured guide graphic' },
     relatedCategoryPath: '/app/jeet-spin/',
     postType: 'launch-status',
@@ -82,14 +82,14 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety Notes',
         paragraphs: [
-          'Jeet Spin\'s safety cannot be assessed before launch. Once the APK is available, verify the source (download only from the platform\'s own website), check the permissions the app requests, and read the withdrawal terms and KYC requirements before depositing anything.',
+          'Jeet Spin\'s safety cannot be assessed before launch. Once the APK is available, verify the source (download only from the platform\'s own website), check the permissions the app requests.',
           'AllYonoUpdate.com does not host, distribute or endorse any gaming APK. This page tracks publicly available information about the Jeet Spin app for reference purposes only.',
         ],
       },
       {
         heading: 'Legal Note',
         paragraphs: [
-          'Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected. Players should confirm Jeet Spin\'s classification and their state\'s specific regulations before playing.',
+          'Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected.',
         ],
       },
     ],
@@ -214,7 +214,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Yono Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['yono rummy apk', 'yono rummy', 'yono rummy apk download', 'yono rummy new'],
     publishedDate: '2026-07-01',
-    lastReviewedDate: '2026-12-02',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/yono-rummy-apk-guide.webp', alt: 'Yono Rummy APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -241,9 +241,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money rummy apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Yono Rummy or any related app is legal or illegal in your specific location — check your state\'s current regulations before downloading or using any rummy app, since rules can differ from neighboring states and can change over time.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Yono Rummy for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -279,7 +279,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Yono Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Is a referral or bonus code the same as my account password?',
@@ -312,7 +312,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Max Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['max rummy apk', 'max rummy', 'max rummy download', 'max rummy new'],
     publishedDate: '2026-07-09',
-    lastReviewedDate: '2026-12-04',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/max-rummy-apk-guide.webp', alt: 'Max Rummy APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -338,9 +338,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'Real-money rummy apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Max Rummy is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Playing Max Rummy for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, rummy played for money included, throughout the country.',
         ],
       },
       {
@@ -376,7 +376,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Max Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, rummy for money included.',
       },
       {
         question: 'Why doesn\'t Max Rummy have a recorded version or file size yet?',
@@ -411,7 +411,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Joy Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['joy rummy apk', 'joy rummy', 'joy rummy download', 'joy rummy app'],
     publishedDate: '2026-11-02',
-    lastReviewedDate: '2026-12-04',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/joy-rummy-apk-guide.webp', alt: 'Joy Rummy APK download illustration with a phone and app icons' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -429,9 +429,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Real-money rummy apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Joy Rummy is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Joy Rummy\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -461,7 +461,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Joy Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists Joy Rummy for reference only.',
       },
       {
         question: 'Has AllYonoUpdate.com verified Joy Rummy\'s bonus or referral terms?',
@@ -492,7 +492,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Max Rummy Mystery Bonus: What It Is & How It Works',
     keywords: ['max rummy mystery bonus', 'max rummy bonus', 'max rummy daily reward', 'max rummy promo code'],
     publishedDate: '2026-07-09',
-    lastReviewedDate: '2026-07-09',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/max-rummy-mystery-bonus.webp', alt: 'Max Rummy Mystery Bonus: What It Is & How It Works — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -523,9 +523,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Real-money rummy apps, including any bonus or reward feature attached to them, are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Max Rummy or its Mystery Bonus feature is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Online money games, rummy played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Max Rummy.',
         ],
       },
       {
@@ -566,7 +566,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Max Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing Max Rummy for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'Is a referral or bonus code the same as my account password?',
@@ -591,7 +591,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'ABC Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['abc rummy apk', 'abc rummy', 'abc rummy download', 'abc rummy new version'],
     publishedDate: '2026-07-13',
-    lastReviewedDate: '2026-07-13',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/abc-rummy-apk-guide.webp', alt: 'ABC Rummy APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -617,9 +617,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money rummy apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that ABC Rummy is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing ABC Rummy for money.',
         ],
       },
       {
@@ -660,7 +660,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is ABC Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Is ABC Rummy the same company as Boss Rummy, Joy Rummy, or Rummy888?',
@@ -698,7 +698,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Gogo Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['gogo rummy apk', 'gogo rummy', 'gogo rummy download', 'gogo rummy new version'],
     publishedDate: '2026-07-13',
-    lastReviewedDate: '2026-07-13',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/gogo-rummy-apk-guide.webp', alt: 'Gogo Rummy APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -724,9 +724,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'Real-money rummy apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Gogo Rummy is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Gogo Rummy for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -766,7 +766,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Gogo Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, rummy for money included.',
       },
       {
         question: 'What game modes does Gogo Rummy offer?',
@@ -804,7 +804,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Yono VIP APK: Membership Tiers Explained & Download FAQ',
     keywords: ['yono vip apk', 'yono vip', 'yono vip game', 'yono vip download'],
     publishedDate: '2026-07-01',
-    lastReviewedDate: '2026-07-09',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/yono-vip-apk-guide.webp', alt: 'Yono VIP APK: Membership Tiers Explained & Download FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-vip/',
     sections: [
@@ -835,9 +835,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Yono Vip or any related app is legal or illegal in your specific location — check your state\'s current regulations before downloading or using any app in this category.',
+          'Playing Yono Vip for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -905,7 +905,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Ind Club APK: Download Guide, Safety Check & FAQ',
     keywords: ['ind club apk', 'ind club', 'ind club download', 'ind club vip'],
     publishedDate: '2026-07-13',
-    lastReviewedDate: '2026-07-13',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/ind-club.webp', alt: 'Ind Club app icon' },
     relatedCategoryPath: '/yono-vip/',
     sections: [
@@ -937,9 +937,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Ind Club is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Ind Club\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -978,7 +978,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Ind Club legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money VIP-tier apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing Ind Club for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'What does "VIP tier" actually mean for Ind Club?',
@@ -1014,7 +1014,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Yono 777 APK: Download Guide & What "777" Apps Are',
     keywords: ['yono 777 apk', 'yono 777', 'yono 777 online', 'yono 777 download'],
     publishedDate: '2026-07-01',
-    lastReviewedDate: '2026-07-09',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/yono-777-apk-guide.webp', alt: 'Yono 777 APK: Download Guide & What "777" Apps Are — featured guide graphic' },
     relatedCategoryPath: '/yono-777/',
     sections: [
@@ -1045,9 +1045,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money casino-style apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Yono 777 or any related app is legal or illegal in your specific location — check your state\'s current regulations before downloading or using any app in this category.',
+          'Online money games, casino-style games played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Yono 777.',
         ],
       },
       {
@@ -1084,7 +1084,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Yono 777 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money casino-style apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'What does "Yono 777 password" actually mean?',
@@ -1326,7 +1326,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Bingo 101 APK: Download Guide, Safety Check & FAQ',
     keywords: ['bingo 101 apk', 'bingo 101', 'bingo 101 download', 'bingo 101 new version'],
     publishedDate: '2026-07-13',
-    lastReviewedDate: '2026-07-13',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/bingo-101.webp', alt: 'Bingo 101 app icon' },
     relatedCategoryPath: '/yono-bingo/',
     sections: [
@@ -1357,9 +1357,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Bingo 101 is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing Bingo 101 for money.',
         ],
       },
       {
@@ -1398,7 +1398,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Bingo 101 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, whatever the game.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any prize or winning claims for Bingo 101?',
@@ -1434,7 +1434,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Spin 101 APK: Download Guide, Safety Check & FAQ',
     keywords: ['spin 101 apk', 'spin 101', 'spin 101 download', 'spin 101 new version'],
     publishedDate: '2026-07-13',
-    lastReviewedDate: '2026-07-13',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/spin-101-apk-guide.webp', alt: 'Spin 101 APK: Download Guide, Safety Check & FAQ — featured guide graphic' },
     relatedCategoryPath: '/yono-spin/',
     sections: [
@@ -1465,9 +1465,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Spin 101 is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Spin 101 for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -1507,7 +1507,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Spin 101 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists Spin 101 for reference only.',
       },
       {
         question: 'Has AllYonoUpdate.com verified how Spin 101\'s outcomes are generated?',
@@ -1542,7 +1542,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'DhanGame: Download Link, Welcome Bonus & Promo Code — What We Know',
     keywords: ['dhan game apk', 'dhan game release date', 'dhan game welcome bonus', 'dhan game promo code', 'dhan game first deposit bonus'],
     publishedDate: '2026-07-18',
-    lastReviewedDate: '2026-12-10',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/dhan-game-launch-guide.webp', alt: 'DhanGame: Release Date, Welcome Bonus and Promo Code — featured guide graphic' },
     relatedCategoryPath: '/yono-slots/',
@@ -1590,9 +1590,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and several apps already listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that DhanGame is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Playing DhanGame for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -1634,11 +1634,11 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is the DhanGame first-deposit bonus really up to 200%?',
-        answer: 'AllYonoUpdate.com has not independently verified DhanGame\'s first-deposit bonus terms. Any percentage figure shown on the publisher\'s own website or inside the app should be confirmed there directly before depositing.',
+        answer: 'AllYonoUpdate.com has not independently verified DhanGame\'s first-deposit bonus terms. Any percentage figure shown on the publisher\'s own website or inside the app is the publisher\'s own claim.',
       },
       {
         question: 'Is DhanGame legal in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing DhanGame for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'Where can I find DhanGame\'s current download link?',
@@ -1869,7 +1869,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Gold Rummy Launch Status: Live Download Link and First Verified Updates',
     keywords: ['gold rummy launch', 'gold rummy launch status', 'gold rummy apk', 'goldrummy20.com'],
     publishedDate: '2026-08-18',
-    lastReviewedDate: '2026-08-19',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/gold-rummy-launch-status.jpg', alt: 'Gold Rummy launch status showing the live download link and pending verification' },
     relatedCategoryPath: '/app/gold-rummy/',
@@ -1912,7 +1912,6 @@ const allBlogPosts: BlogPost[] = [
           '• Requested app permissions',
           '• Welcome bonus or promo-code terms, if and when announced',
           '• Minimum withdrawal amount and payout method',
-          '• State-by-state availability in India',
           'None of these gaps mean anything is wrong with Gold Rummy specifically — they mean this report only states what has actually been checked, rather than filling gaps with assumptions.',
         ],
       },
@@ -1920,7 +1919,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'What This Page Is Not',
         paragraphs: [
           'This is not a full review of Gold Rummy\'s gameplay, fairness, or feature set — that requires more independent testing than has happened yet. It\'s also not a promotional page; AllYonoUpdate.com does not host, develop, or operate Gold Rummy, and linking to its download page is not an endorsement.',
-          'Some apps listed on this network are not available in every Indian state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This page does not state that Gold Rummy is legal or illegal in any specific location — check your state\'s current regulations before downloading or using it.',
+          'Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance, so this report is not a guide to playing Gold Rummy for money in any state.',
         ],
       },
       {
@@ -1961,7 +1960,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Money Rummy Launch Status: Live Download Link and First Verified Updates',
     keywords: ['money rummy launch date', 'money rummy launch status', 'money rummy apk', 'moneyrummyff.com'],
     publishedDate: '2026-09-08',
-    lastReviewedDate: '2026-11-04',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/money-rummy-launch-status.jpg', alt: 'Money Rummy launch status showing the live download link and pending verification' },
     relatedCategoryPath: '/app/money-rummy/',
@@ -2004,7 +2003,6 @@ const allBlogPosts: BlogPost[] = [
           '• Requested app permissions',
           '• Welcome bonus or promo-code terms, if and when announced',
           '• Minimum withdrawal amount and payout method',
-          '• State-by-state availability in India',
           'None of these gaps mean anything is wrong with Money Rummy specifically — they mean this report only states what has actually been checked, rather than filling gaps with assumptions.',
         ],
       },
@@ -2012,7 +2010,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'What This Page Is Not',
         paragraphs: [
           'This is not a full review of Money Rummy\'s gameplay, fairness, or feature set — that requires more independent testing than has happened yet. It\'s also not a promotional page; AllYonoUpdate.com does not host, develop, or operate Money Rummy, and linking to its download page is not an endorsement.',
-          'Some apps listed on this network are not available in every Indian state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This page does not state that Money Rummy is legal or illegal in any specific location — check your state\'s current regulations before downloading or using it.',
+          'Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance, so this report is not a guide to playing Money Rummy for money in any state.',
         ],
       },
       {
@@ -2059,7 +2057,7 @@ const allBlogPosts: BlogPost[] = [
     h1: "Money Rummy's '57th Platform' Claim, Eleven Weeks Later: Six More Yono Apps Have Launched Since",
     keywords: ['money rummy 57th platform', 'is money rummy the 57th platform', 'money rummy yono network', 'money rummy status update', 'money rummy launch update'],
     publishedDate: '2026-11-21',
-    lastReviewedDate: '2026-11-29',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/money-rummy-57th-platform-status-check.webp', alt: 'Money Rummy 57th platform claim status check — five newer Yono apps launched since graphic' },
     relatedCategoryPath: '/app/money-rummy/',
@@ -2109,7 +2107,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety and Legal Note',
         paragraphs: [
-          "AllYonoUpdate.com does not host, distribute, or endorse the Money Rummy APK, and has not independently verified its \"57th platform\" claim or any bonus, referral, or withdrawal term appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm Money Rummy's classification and your state's specific rules before playing. This is 18+ content.",
+          "AllYonoUpdate.com does not host, distribute, or endorse the Money Rummy APK, and has not independently verified its \"57th platform\" claim or any bonus, referral, or withdrawal term appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This is 18+ content.",
         ],
       },
     ],
@@ -2413,7 +2411,7 @@ const allBlogPosts: BlogPost[] = [
     h1: "Jaiho Play Launch Date: Launched 15 Oct 2026, Status Report",
     keywords: ["jaiho play launch date", "jaiho play release date", "jaiho play launch time"],
     publishedDate: "2026-10-15",
-    lastReviewedDate: "2026-10-15",
+    lastReviewedDate: '2026-12-23',
     postType: "launch-status",
     image: { src: "/images/blog/jaiho-play-launch-status.webp", alt: "Jaiho Play Launch Date: Launched 15 Oct 2026 — featured guide graphic" },
     relatedCategoryPath: "/latest-updates/",
@@ -2453,7 +2451,7 @@ const allBlogPosts: BlogPost[] = [
           "• Payment tests. UPI, Paytm and BHIM are shown, but we have not tested a payment.",
           "• Official website or store listing. None yet.",
           "• Terms and privacy policy. Not yet reviewed.",
-          "• India availability and legal status. Not yet reviewed.",
+
         ],
       },
       {
@@ -2516,7 +2514,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: "Notice",
         paragraphs: [
-          "18+ only. Online games involving money carry financial risk and may be restricted where you live. Play responsibly. AllYonoUpdate.com is an independent tracker and is not affiliated with Jaiho Play or any app listed here. Download links on this page are referral links and may earn a commission.",
+          "18+ only. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. AllYonoUpdate.com is an independent tracker and is not affiliated with Jaiho Play or any app listed here. Download links on this page are referral links and may earn a commission.",
         ],
       },
     ],
@@ -3283,7 +3281,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'VIP Rummy: New Game Launch, 20 October 2026',
     keywords: ['vip rummy new game update', 'vip rummy launch', 'vip rummy apk'],
     publishedDate: '2026-10-20',
-    lastReviewedDate: '2026-10-20',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/blogs-img/vip-rummy-new-game-update.webp', alt: 'VIP Rummy: New Game Launch, 20 October 2026 — featured guide graphic' },
     relatedCategoryPath: '/app/vip-rummy/',
     postType: 'launch-status',
@@ -3310,14 +3308,14 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety Notes',
         paragraphs: [
-          'VIP Rummy\'s safety cannot be assessed before an official APK is available for inspection. Once it is, verify the source, check the permissions the app requests, and read the withdrawal terms and KYC requirements before depositing anything.',
+          'VIP Rummy\'s safety cannot be assessed before an official APK is available for inspection. Once it is, verify the source, check the permissions the app requests.',
           'AllyonoUpdate.com does not host, distribute or endorse any gaming APK. This page tracks publicly available information about VIP Rummy for reference purposes only.',
         ],
       },
       {
         heading: 'Legal Note',
         paragraphs: [
-          'Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Players should confirm VIP Rummy\'s classification and their state\'s specific regulations before playing. This is 18+ content.',
+          'Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This is 18+ content.',
         ],
       },
     ],
@@ -3347,7 +3345,7 @@ const allBlogPosts: BlogPost[] = [
     h1: "VIP Rummy, One Month Later: The Bonus and Promo Code Still Aren't Confirmed",
     keywords: ['vip rummy bonus', 'vip rummy promo code', 'vip rummy welcome bonus', 'is vip rummy bonus confirmed', 'vip rummy update'],
     publishedDate: '2026-11-19',
-    lastReviewedDate: '2026-11-19',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/vip-rummy-one-month-status-check.webp', alt: 'VIP Rummy one month status check — bonus and promo code still unconfirmed graphic' },
     relatedCategoryPath: '/app/vip-rummy/',
@@ -3385,7 +3383,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety and Legal Note',
         paragraphs: [
-          "AllYonoUpdate.com does not host, distribute, or endorse the VIP Rummy APK, and has not verified any bonus or promo-code claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm VIP Rummy's classification and your state's specific rules before playing. This is 18+ content.",
+          "AllYonoUpdate.com does not host, distribute, or endorse the VIP Rummy APK, and has not verified any bonus or promo-code claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This is 18+ content.",
         ],
       },
     ],
@@ -3420,7 +3418,7 @@ const allBlogPosts: BlogPost[] = [
     h1: '101Z APK: Download Guide, Safety Check & FAQ',
     keywords: ['101z apk', '101z', '101z download', '101z new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/101z.webp', alt: '101Z app icon' },
     relatedCategoryPath: '/yono-arcade/',
     sections: [
@@ -3451,9 +3449,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory — including some bundled inside multi-game arcade apps like 101Z — are not available in every state, among them Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that 101Z is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          '101Z\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -3493,7 +3491,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is 101Z legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any mode, reward, or winning claim for 101Z?',
@@ -3530,7 +3528,7 @@ const allBlogPosts: BlogPost[] = [
     h1: '567 Slots APK: Download Guide, Safety Check & FAQ',
     keywords: ['567 slots apk', '567 slots', '567 slots download', '567 slots new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/567-slots.webp', alt: '567 Slots app icon' },
     relatedCategoryPath: '/yono-slots/',
     sections: [
@@ -3561,9 +3559,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'State-level rules for real-money apps in this category vary across India, and some listings tracked here — not available in states such as Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — reflect that. This guide takes no position on whether 567 Slots is legal where you live; confirm your state\'s current regulations first.',
+          'Online money games, games played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for 567 Slots.',
         ],
       },
       {
@@ -3603,7 +3601,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is 567 Slots legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, whatever the game.',
       },
       {
         question: 'How are spin outcomes generated in slot-style apps like 567 Slots?',
@@ -3640,7 +3638,7 @@ const allBlogPosts: BlogPost[] = [
     h1: '789 Jackpot APK: Download Guide, Safety Check & FAQ',
     keywords: ['789 jackpot apk', '789 jackpot', '789 jackpot download', '789 jackpot new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/789-jackpot.webp', alt: '789 Jackpot app icon' },
     relatedCategoryPath: '/yono-slots/',
     sections: [
@@ -3671,9 +3669,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Apps in this category are subject to different real-money gaming rules state by state in India, and this directory already tracks apps that are restricted in Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. Nothing here should be read as a claim that 789 Jackpot is legal or illegal in your state — that is for you to confirm locally before downloading.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing 789 Jackpot for money.',
         ],
       },
       {
@@ -3713,7 +3711,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is 789 Jackpot legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists 789 Jackpot for reference only.',
       },
       {
         question: 'How are spin and jackpot outcomes generated in apps like 789 Jackpot?',
@@ -3750,7 +3748,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Hindi 777 APK: Download Guide, Safety Check & FAQ',
     keywords: ['hindi 777 apk', 'hindi777', 'hindi 777 download', 'hindi 777 new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/hindi777.webp', alt: 'Hindi 777 app icon' },
     relatedCategoryPath: '/yono-777/',
     sections: [
@@ -3781,9 +3779,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Indian states regulate real-money apps in this category inconsistently, and a number of apps listed on this site are unavailable in at least Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide makes no claim about Hindi 777\'s legal status in your location — check your own state\'s rules before downloading or using it.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Hindi 777 for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -3823,7 +3821,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Hindi 777 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing Hindi 777 for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'How are outcomes generated in "777"-style apps like Hindi 777?',
@@ -3860,7 +3858,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Ind Slots APK: Download Guide, Safety Check & FAQ',
     keywords: ['ind slots apk', 'ind slots', 'ind slots download', 'ind slots new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/ind-slots.webp', alt: 'Ind Slots app icon' },
     relatedCategoryPath: '/yono-slots/',
     sections: [
@@ -3891,9 +3889,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Ind Slots is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Playing Ind Slots for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -3933,7 +3931,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Ind Slots legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'How are spin outcomes generated in slot-style apps like Ind Slots?',
@@ -3970,7 +3968,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'INR Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['inr rummy apk', 'inr rummy', 'inr rummy download', 'inr rummy new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/inr-rummy.webp', alt: 'INR Rummy app icon' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -4001,9 +3999,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'State-level rules for real-money rummy apps vary across India, and some listings tracked here — not available in states such as Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — reflect that. This guide takes no position on whether INR Rummy is legal where you live; confirm your state\'s current regulations first.',
+          'INR Rummy\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -4042,7 +4040,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is INR Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, rummy for money included.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any bonus or winning claim for INR Rummy?',
@@ -4079,7 +4077,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Jahio 777 APK: Download Guide, Safety Check & FAQ',
     keywords: ['jahio 777 apk', 'jahio 777', 'jahio 777 download', 'jahio 777 new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/jahio-777.webp', alt: 'Jahio 777 app icon' },
     relatedCategoryPath: '/yono-777/',
     sections: [
@@ -4110,9 +4108,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Apps in this category are subject to different real-money gaming rules state by state in India, and this directory already tracks apps that are restricted in Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. Nothing here should be read as a claim that Jahio 777 is legal or illegal in your state — that is for you to confirm locally before downloading.',
+          'Online money games, games played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Jahio 777.',
         ],
       },
       {
@@ -4152,7 +4150,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Jahio 777 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists Jahio 777 for reference only.',
       },
       {
         question: 'How are outcomes generated in "777"-style apps like Jahio 777?',
@@ -4189,7 +4187,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Jaiho91 APK: Download Guide, Safety Check & FAQ',
     keywords: ['jaiho91 apk', 'jaiho91', 'jaiho91 download', 'jaiho91 new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/jaiho91.webp', alt: 'Jaiho91 app icon' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -4220,9 +4218,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Indian states regulate real-money rummy apps inconsistently, and a number of apps listed on this site are unavailable in at least Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide makes no claim about Jaiho91\'s legal status in your location — check your own state\'s rules before downloading or using it.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing Jaiho91 for money.',
         ],
       },
       {
@@ -4261,7 +4259,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Jaiho91 legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing Jaiho91 for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any bonus or winning claim for Jaiho91?',
@@ -4298,7 +4296,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'OK Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['ok rummy apk', 'ok rummy', 'ok rummy download', 'ok rummy new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/ok-rummy.webp', alt: 'OK Rummy app icon' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -4329,9 +4327,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'State-level rules for real-money rummy apps vary across India, and some listings tracked here — not available in states such as Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — reflect that. This guide takes no position on whether OK Rummy is legal where you live; confirm your state\'s current regulations first.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records OK Rummy for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -4370,7 +4368,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is OK Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any bonus or winning claim for OK Rummy?',
@@ -4407,7 +4405,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Share Slots APK: Download Guide, Safety Check & FAQ',
     keywords: ['share slots apk', 'share slots', 'share slots download', 'share slots new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/share-slots.webp', alt: 'Share Slots app icon' },
     relatedCategoryPath: '/yono-slots/',
     sections: [
@@ -4438,9 +4436,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'Real-money apps in this category are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Share Slots is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Playing Share Slots for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -4480,7 +4478,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Share Slots legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, whatever the game.',
       },
       {
         question: 'How are spin outcomes generated in slot-style apps like Share Slots?',
@@ -4517,7 +4515,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Slots Winner APK: Download Guide, Safety Check & FAQ',
     keywords: ['slots winner apk', 'slots winner', 'slots winner download', 'slots winner new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/slots-winner.webp', alt: 'Slots Winner app icon' },
     relatedCategoryPath: '/yono-slots/',
     sections: [
@@ -4548,9 +4546,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Apps in this category are subject to different real-money gaming rules state by state in India, and this directory already tracks apps that are restricted in Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. Nothing here should be read as a claim that Slots Winner is legal or illegal in your state — that is for you to confirm locally before downloading.',
+          'Slots Winner\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -4590,7 +4588,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Slots Winner legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money apps in this category. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists Slots Winner for reference only.',
       },
       {
         question: 'How are spin outcomes generated in slot-style apps like Slots Winner?',
@@ -4627,7 +4625,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Top Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['top rummy apk', 'top rummy', 'top rummy download', 'top rummy new version'],
     publishedDate: '2026-10-23',
-    lastReviewedDate: '2026-10-23',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/games/top-rummy.webp', alt: 'Top Rummy app icon' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -4658,9 +4656,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Indian states regulate real-money rummy apps inconsistently, and a number of apps listed on this site are unavailable in at least Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide makes no claim about Top Rummy\'s legal status in your location — check your own state\'s rules before downloading or using it.',
+          'Online money games, rummy played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Top Rummy.',
         ],
       },
       {
@@ -4699,7 +4697,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Top Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Playing Top Rummy for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any bonus or winning claim for Top Rummy?',
@@ -4908,7 +4906,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Hi Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['hi rummy apk', 'hi rummy', 'hi rummy download', 'hi rummy app'],
     publishedDate: '2026-10-28',
-    lastReviewedDate: '2026-10-28',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/hi-rummy-apk-guide.webp', alt: 'Hi Rummy app icon with a waving hand greeting and playing cards' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -4939,9 +4937,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'State-level rules for real-money rummy apps vary across India, and some listings tracked here — not available in states such as Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — reflect that. This guide takes no position on whether Hi Rummy is legal where you live; confirm your state\'s current regulations first.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing Hi Rummy for money.',
         ],
       },
       {
@@ -4980,7 +4978,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Hi Rummy legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Has AllYonoUpdate.com verified any bonus or winning claim for Hi Rummy?',
@@ -5017,7 +5015,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Rummy Ludo APK: Download Guide, Safety Check & FAQ',
     keywords: ['rummy ludo apk', 'rummy ludo', 'rummy ludo download', 'is rummy ludo a ludo game'],
     publishedDate: '2026-10-29',
-    lastReviewedDate: '2026-10-29',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/rummy-ludo-apk-guide.webp', alt: 'Rummy Ludo app icon with playing cards and a die' },
     relatedCategoryPath: '/yono-rummy/',
     sections: [
@@ -5047,9 +5045,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'State-level rules for real-money rummy apps vary across India, and some listings tracked here — not available in states such as Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — reflect that. This guide takes no position on whether Rummy Ludo is legal where you live; confirm your state\'s current regulations first.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Rummy Ludo for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -5090,7 +5088,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Rummy Ludo legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money rummy apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, rummy for money included.',
       },
       {
         question: 'Is Rummy Ludo the same company as Yono Rummy or OK Rummy?',
@@ -5329,7 +5327,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Neta Vip APK: Download Guide, Safety Check & FAQ',
     keywords: ['neta vip apk', 'neta vip', 'neta vip download', 'neta vip app'],
     publishedDate: '2026-11-03',
-    lastReviewedDate: '2026-11-03',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/neta-vip-apk-guide.webp', alt: 'Neta Vip APK download illustration with a phone and app icons' },
     relatedCategoryPath: '/yono-vip/',
     sections: [
@@ -5347,9 +5345,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Neta Vip is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
+          'Playing Neta Vip for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -5379,7 +5377,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Neta Vip legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money gaming apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'No state is an exception. The Promotion and Regulation of Online Gaming Act, 2025 came into force on 1 May 2026 and bans online money games nationwide. This site lists Neta Vip for reference only.',
       },
       {
         question: 'What is Neta Vip\'s sign-up bonus?',
@@ -5407,7 +5405,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Cash Rummy APK: Download Guide, Safety Check & FAQ',
     keywords: ['cash rummy apk', 'cash rummy download', 'cash rummy app', 'cash rummy bonus'],
     publishedDate: '2026-11-05',
-    lastReviewedDate: '2026-11-05',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/cash-rummy-launch-status.webp', alt: 'Cash Rummy APK: Download Guide, Safety Check and FAQ — featured guide graphic' },
     relatedCategoryPath: '/app/cash-rummy/',
@@ -5425,9 +5423,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across states, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state Cash Rummy is legal or illegal in your location.',
+          'Cash Rummy\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -5480,7 +5478,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Cash Rummy, Two Weeks Later: Is the Bonus Still ₹50–500?',
     keywords: ['cash rummy bonus', 'cash rummy welcome bonus', 'is cash rummy still live', 'cash rummy minimum withdrawal', 'cash rummy update'],
     publishedDate: '2026-11-20',
-    lastReviewedDate: '2026-11-20',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/cash-rummy-two-weeks-status-check.webp', alt: 'Cash Rummy two-week status check — bonus and withdrawal terms unchanged since launch graphic' },
     relatedCategoryPath: '/app/cash-rummy/',
@@ -5518,7 +5516,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety and Legal Note',
         paragraphs: [
-          "AllYonoUpdate.com does not host, distribute, or endorse the Cash Rummy APK, and has not independently verified any bonus, minimum-withdrawal, or referral claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm Cash Rummy's classification and your state's specific rules before playing. This is 18+ content.",
+          "AllYonoUpdate.com does not host, distribute, or endorse the Cash Rummy APK, and has not independently verified any bonus, minimum-withdrawal, or referral claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This is 18+ content.",
         ],
       },
     ],
@@ -5541,7 +5539,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Maha Games APK: Welcome Bonus, Minimum Withdrawal and Download Guide',
     keywords: ['maha games apk', 'maha games app', 'maha games download', 'maha games bonus', 'maha games minimum withdrawal'],
     publishedDate: '2026-11-04',
-    lastReviewedDate: '2026-11-04',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/maha-games-apk-guide.webp', alt: 'Maha Games APK: Welcome Bonus, Minimum Withdrawal and Download Guide — featured guide graphic' },
     relatedCategoryPath: '/yono-arcade/',
     postType: 'guide',
@@ -5557,7 +5555,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'Maha Games Welcome Bonus and Minimum Withdrawal',
         paragraphs: [
           'Maha Games offers a ₹150 welcome bonus to new sign-ups and sets a ₹100 minimum withdrawal threshold. These two figures are the ones most frequently searched for this app, and they are recorded here as published by the platform rather than estimated from similar apps in the category.',
-          'As with every listing in this directory, AllYonoUpdate.com has not independently audited Maha Games\'s internal wagering or eligibility rules beyond these two headline figures. Read the platform\'s own terms inside the app before depositing or attempting a withdrawal, since bonus eligibility conditions (such as minimum play-through) are set and changed by the publisher, not by this site.',
+          'As with every listing in this directory, AllYonoUpdate.com has not independently audited Maha Games\'s internal wagering or eligibility rules beyond these two headline figures. Bonus eligibility conditions (such as minimum play-through) are set and changed by the publisher, not by this site.',
         ],
       },
       {
@@ -5581,10 +5579,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Maha Games is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it.',
-          'Online money games have also been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm Maha Games\'s current classification and your state\'s specific rules before depositing or playing.',
+          'Online money games, games played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Maha Games.',
         ],
       },
       {
@@ -5609,7 +5606,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Maha Games legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money gaming apps. Check your local rules before downloading or using Maha Games.',
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'Is a referral or bonus code the same as my account password?',
@@ -5713,7 +5710,7 @@ const allBlogPosts: BlogPost[] = [
     h1: '123 Rummy Launch Status: Live Download Link and First Verified Updates',
     keywords: ['123 rummy launch', '123 rummy launch status', '123 rummy apk'],
     publishedDate: '2026-11-10',
-    lastReviewedDate: '2026-11-16',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/123-rummy-launch-status.jpg', alt: '123 Rummy launch status showing the live download link and pending verification' },
     relatedCategoryPath: '/app/123-rummy/',
@@ -5756,7 +5753,6 @@ const allBlogPosts: BlogPost[] = [
           '• Requested app permissions',
           '• Welcome bonus or promo-code terms, if and when announced',
           '• Minimum withdrawal amount and payout method',
-          '• State-by-state availability in India',
           'None of these gaps mean anything is wrong with 123 Rummy specifically — they mean this report only states what has actually been checked, rather than filling gaps with assumptions.',
         ],
       },
@@ -5764,7 +5760,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'What This Page Is Not',
         paragraphs: [
           'This is not a full review of 123 Rummy\'s gameplay, fairness, or feature set — that requires more independent testing than has happened yet. It\'s also not a promotional page; AllYonoUpdate.com does not host, develop, or operate 123 Rummy, and linking to its download page is not an endorsement.',
-          'Some apps listed on this network are not available in every Indian state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This page does not state that 123 Rummy is legal or illegal in any specific location — check your state\'s current regulations before downloading or using it.',
+          'Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance, so this report is not a guide to playing 123 Rummy for money in any state.',
         ],
       },
       {
@@ -5805,7 +5801,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Spin Winner APK: Download Guide, Safety Check & FAQ',
     keywords: ['spin winner apk', 'spin winner', 'spin winner download', 'spin winner app'],
     publishedDate: '2026-11-15',
-    lastReviewedDate: '2026-11-15',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/spin-winner-apk-guide.webp', alt: 'Spin Winner APK download illustration with a phone, a spin wheel icon, and a small result-history ticker' },
     relatedCategoryPath: '/yono-spin/',
     postType: 'guide',
@@ -5843,9 +5839,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across Indian states, and some apps listed in this directory are not available in every state, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Spin Winner is legal or illegal in your specific location — check your state\'s current regulations before downloading or using it. Online money games have also been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance. Nothing on this page is advice on playing Spin Winner for money.',
         ],
       },
       {
@@ -5876,7 +5872,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Spin Winner legal to download in my state?',
-        answer: 'This depends on your state\'s current regulations for real-money gaming apps. Check your local rules before downloading or using any app in this category.',
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, whatever the game.',
       },
       {
         question: 'How often is this app record reviewed?',
@@ -6176,7 +6172,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Yono Games APK: Download Guide, Game List & FAQ',
     keywords: ['yono games apk', 'yono games download', 'yono games app', 'yono games game list'],
     publishedDate: '2026-11-24',
-    lastReviewedDate: '2026-11-24',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/yono-games-apk-guide.webp', alt: 'Yono Games APK download guide featured graphic' },
     relatedCategoryPath: '/yono-arcade/',
     sections: [
@@ -6230,9 +6226,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Indian Law Since 1 May 2026',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across Indian states, and some apps tracked in this directory aren\'t available everywhere, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. Nothing here states that Yono Games specifically is legal or illegal where you are — check your state\'s current rules first. Online money games have also been barred nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
+          'There is no state-by-state answer any more. Since 1 May 2026, online money games have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance. This guide records Yono Games for reference and does not invite anyone to play it for money.',
         ],
       },
       {
@@ -6277,7 +6273,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Spin Crush APK: Download Guide, Safety Check & FAQ',
     keywords: ['spin crush apk', 'spin crush download', 'spin crush app', 'spin crush games'],
     publishedDate: '2026-11-25',
-    lastReviewedDate: '2026-11-25',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/spin-crush-apk-guide.webp', alt: 'Spin Crush APK download guide featured graphic' },
     relatedCategoryPath: '/yono-spin/',
     postType: 'guide',
@@ -6321,9 +6317,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Notes',
+        heading: 'Is It Legal in India?',
         paragraphs: [
-          'Real-money gaming apps are regulated differently across Indian states, and some apps in this directory are not available everywhere, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim. This guide does not state that Spin Crush is legal or illegal in your location — check your state\'s current rules first. Online money games have also been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
+          'Playing Spin Crush for money is not legal in any Indian state. The Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 came into force on 1 May 2026 and prohibit online money games, games played for money included, throughout the country.',
         ],
       },
       {
@@ -6354,7 +6350,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Spin Crush legal to download in my state?',
-        answer: 'That depends on your state\'s current rules for real-money gaming apps. Check local regulations before downloading.',
+        answer: 'Playing Spin Crush for money is not permitted anywhere in India. Online money games have been prohibited nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.',
       },
       {
         question: 'How often is this app record reviewed?',
@@ -6371,20 +6367,26 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'jaiho-win-apk-guide',
     title: 'Jaiho Win APK: Download Status, Features & Safety Check | AllYonoUpdate',
-    metaDescription: "Jaiho Win app details from the All Yono directory — current download link, what's confirmed, what isn't, and how it relates to other Jaiho-named apps.",
+    metaDescription: "Jaiho Win app details from the All Yono directory — current download domain, what's confirmed, what isn't, and how it relates to other Jaiho-named apps.",
     h1: 'Jaiho Win APK: What It Is, Download Status & Safety Check',
-    keywords: ['jaiho win apk', 'jaiho win apk download', 'jaiho win app', 'jaihowin11.com'],
+    keywords: ['jaiho win apk', 'jaiho win apk download', 'jaiho win app', 'jaihowin9.com'],
     publishedDate: '2026-11-26',
-    lastReviewedDate: '2026-11-26',
-    image: { src: '/images/blog/jaiho-win-apk-guide.webp', alt: 'Spin wheel icon with a loading checkmark badge representing a verified live download link for Jaiho Win' },
+    lastReviewedDate: '2026-12-23',
+    image: { src: '/images/blog/jaiho-win-apk-guide.webp', alt: 'Spin wheel icon with a loading badge, Jaiho Win APK guide graphic' },
     relatedCategoryPath: '/yono-spin/',
     postType: 'guide',
     sections: [
       {
+        heading: 'Update, 23 December 2026',
+        paragraphs: [
+          'This guide was written on 26 November 2026, when Jaiho Win\'s Download button pointed to jaihowin11.com. When this site\'s app records were updated on 22 December 2026, Jaiho Win\'s download domain was recorded as jaihowin9.com, and the present-tense references below have been corrected to match. The 26 November check described below was made on jaihowin11.com and has not been repeated on the new domain.',
+        ],
+      },
+      {
         heading: 'What Is Jaiho Win',
         paragraphs: [
-          'Jaiho Win is one of the spin-category apps tracked in the All Yono directory, distributed from jaihowin11.com rather than a conventional app store. The name places it in the "Jaiho" family alongside Jaiho Spin, Jaiho Slot, Jaiho Rummy and Jaiho Arcade — five separately listed apps that share a word in their name but nothing recorded here ties them together as one operation.',
-          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host or operate Jaiho Win, and the APK file is never stored on this website. The Download button on Jaiho Win\'s app page leads straight to the platform\'s own site.',
+          'Jaiho Win is one of the spin-category apps tracked in the All Yono directory, distributed from jaihowin9.com rather than a conventional app store. The name places it in the "Jaiho" family alongside Jaiho Spin, Jaiho Slot, Jaiho Rummy and Jaiho Arcade — five separately listed apps that share a word in their name but nothing recorded here ties them together as one operation.',
+          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host or operate Jaiho Win, and the APK file is never stored on this website. The Download button on Jaiho Win\'s app page leads to jaihowin9.com.',
         ],
       },
       {
@@ -6393,7 +6395,7 @@ const allBlogPosts: BlogPost[] = [
           'Recorded details so far:',
           '• App name: Jaiho Win',
           '• Directory category: Spin',
-          '• Current download source: jaihowin11.com',
+          '• Current download source: jaihowin9.com (jaihowin11.com until 22 December 2026)',
           '• Software version: Not recorded',
           '• File size: Not recorded',
           '• Minimum Android version: Not recorded',
@@ -6412,7 +6414,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Is the Jaiho Win Download Link Live?',
         paragraphs: [
-          'Yes. jaihowin11.com loaded without error during this check. AllYonoUpdate.com does not host or mirror the APK file — the Download button on [Jaiho Win\'s app page](/app/jaiho-win/) routes to that address directly. What the file actually installs, which permissions it requests, and its real in-app feature set are outside what this check covered; that kind of inspection happens after personally installing an app, not before.',
+          'On 26 November 2026, yes: jaihowin11.com loaded without error during that check. The Download button on [Jaiho Win\'s app page](/app/jaiho-win/) now leads to jaihowin9.com, and that page has not been loaded and checked since. AllYonoUpdate.com does not host or mirror the APK file. What the file actually installs, which permissions it requests, and its real in-app feature set are outside what this check covered; that kind of inspection happens after personally installing an app, not before.',
         ],
       },
       {
@@ -6425,13 +6427,13 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety Checklist Before Installing',
         paragraphs: [
-          'Before installing an APK from outside an app store: confirm the address matches jaihowin11.com exactly, rather than a forwarded link or a shortened URL. Read which permissions the installer asks for. Check that no page is demanding an existing account password to "unlock" anything. None of these steps are specific to Jaiho Win — they apply to every APK listed in this directory.',
+          'Before installing an APK from outside an app store, check that the address you land on is jaihowin9.com, the domain this site\'s Jaiho Win button leads to, and be wary of shortened links. Read which permissions the installer asks for. Check that no page is demanding an existing account password to "unlock" anything. None of these steps are specific to Jaiho Win — they apply to every APK listed in this directory.',
         ],
       },
       {
-        heading: 'State-by-State Legality Note',
+        heading: 'Legal Status in India',
         paragraphs: [
-          'A number of apps in this directory, Jaiho Win included, are not available in every Indian state. Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland and Sikkim restrict real-money gaming apps more heavily than other states do. This guide makes no claim about Jaiho Win\'s legal status where you live, so check your own state\'s current rules first. Online money games have been prohibited nationwide in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, a restriction that applies regardless of which app is involved.',
+          'Jaiho Win\'s listing here is information, not an invitation to play. Under the Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, online money games are prohibited nationwide whether they rely on skill or chance, and advertising them is also an offence.',
         ],
       },
       {
@@ -6444,11 +6446,11 @@ const allBlogPosts: BlogPost[] = [
     faqs: [
       {
         question: 'Does AllYonoUpdate.com host the Jaiho Win APK file?',
-        answer: 'No. The Download button on Jaiho Win\'s app page leads directly to jaihowin11.com. No file is stored on this site.',
+        answer: 'No. The Download button on Jaiho Win\'s app page leads to jaihowin9.com. No file is stored on this site.',
       },
       {
         question: 'Is the Jaiho Win download link currently working?',
-        answer: 'Yes, confirmed on 26 November 2026 — the link returned a normal response and loaded its page. AllYonoUpdate.com has not installed or reviewed the file itself.',
+        answer: 'The 26 November 2026 check found the link, then at jaihowin11.com, loading normally. The button now leads to jaihowin9.com, and that page has not been loaded and checked since. AllYonoUpdate.com has not installed or reviewed the file itself.',
       },
       {
         question: 'Is Jaiho Win the same app as Jaiho Spin?',
@@ -6464,7 +6466,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Jaiho Win legal to download in my state?',
-        answer: "That depends on your state's current rules. Several Indian states restrict real-money gaming apps more than others, and online money games have been nationally prohibited since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.",
+        answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.',
       },
       {
         question: 'How often is this guide reviewed?',
@@ -6484,7 +6486,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'Love Rummy APK: What It Is, Download Status & Safety Check',
     keywords: ['love rummy apk', 'love rummy apk download', 'love rummy app', 'loverummy7.com'],
     publishedDate: '2026-11-27',
-    lastReviewedDate: '2026-11-27',
+    lastReviewedDate: '2026-12-23',
     image: { src: '/images/blog/love-rummy-apk-guide.webp', alt: 'Playing cards icon with a loading checkmark badge representing a verified live download link for Love Rummy' },
     relatedCategoryPath: '/yono-rummy/',
     postType: 'guide',
@@ -6538,9 +6540,9 @@ const allBlogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'State-by-State Legality Note',
+        heading: 'What Indian Law Says Now',
         paragraphs: [
-          "A number of apps in this directory, Love Rummy included, are not available in every Indian state. Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland and Sikkim restrict real-money gaming apps more heavily than other states do. This guide makes no claim about Love Rummy's legal status where you live, so check your own state's current rules first. Online money games have been prohibited nationwide in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, a restriction that applies regardless of which app is involved.",
+          'Online money games, rummy played for money included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers every state, so where you live does not change the answer for Love Rummy.',
         ],
       },
       {
@@ -6573,7 +6575,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         question: 'Is Love Rummy legal to download in my state?',
-        answer: "That depends on your state's current rules. Several Indian states restrict real-money gaming apps more than others, and online money games have been nationally prohibited since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.",
+        answer: 'The answer no longer depends on your state. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games throughout India, rummy for money included.',
       },
       {
         question: 'How often is this guide reviewed?',
@@ -6694,20 +6696,26 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'jaiho-arcade-apk-guide',
     title: 'Jaiho Arcade APK: Download Status, Features & Safety Check | AllYonoUpdate',
-    metaDescription: "Jaiho Arcade app details from the All Yono directory — current download link, what the platform's own page states, what isn't verified, and how it differs from Jaiho Play and Jaiho Rummy.",
+    metaDescription: 'Jaiho Arcade app details from the All Yono directory: what its link showed on 28 Nov 2026, what isn\'t verified, and how it differs from Jaiho Play and Jaiho Rummy.',
     h1: 'Jaiho Arcade APK: What It Is, Download Status & Safety Check',
     keywords: ['jaiho arcade apk', 'jaiho arcade apk download', 'jaiho arcade app', 'jaihoarcade18.com'],
     publishedDate: '2026-11-28',
-    lastReviewedDate: '2026-11-28',
-    image: { src: '/images/blog/jaiho-arcade-apk-guide.webp', alt: 'Arcade joystick icon with a loading checkmark badge representing a verified live download link for Jaiho Arcade' },
+    lastReviewedDate: '2026-12-23',
+    image: { src: '/images/blog/jaiho-arcade-apk-guide.webp', alt: 'Arcade joystick icon with a loading badge, Jaiho Arcade APK guide graphic' },
     relatedCategoryPath: '/yono-arcade/',
     postType: 'guide',
     sections: [
       {
+        heading: 'Update, 23 December 2026',
+        paragraphs: [
+          'This guide was written on 28 November 2026, when Jaiho Arcade\'s Download button pointed to jaihoarcade18.com. Since 22 December 2026 the Jaiho Arcade app page no longer names a download domain, and the 28 November check below has not been repeated. Read the details below as what was seen on 28 November, not as a current check.',
+        ],
+      },
+      {
         heading: 'What Is Jaiho Arcade',
         paragraphs: [
-          'Jaiho Arcade is one of the arcade-category apps tracked in the All Yono directory, distributed from jaihoarcade18.com rather than a conventional app store. The "Jaiho" name is shared with two other separately catalogued apps in this directory — Jaiho Play (rummy and Teen Patti, at jaihogo.com) and Jaiho Rummy (at jaihorummy1.com) — but a shared name prefix doesn\'t mean shared ownership, login, or bonus terms. All three are filed as distinct platforms with distinct domains.',
-          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host or operate Jaiho Arcade, and the APK file is never stored on this website. The Download button on Jaiho Arcade\'s app page leads straight to the platform\'s own site.',
+          'Jaiho Arcade is one of the arcade-category apps tracked in the All Yono directory, distributed from its own download site rather than a conventional app store (jaihoarcade18.com when this guide was written). The "Jaiho" name is shared with two other separately catalogued apps in this directory — Jaiho Play (rummy and Teen Patti, at jaihogo.com) and Jaiho Rummy, whose button now opens the Rush Gala download site (rushgala.club) because Jaiho Rummy shares its referral link with Rush Gala. A shared name prefix doesn\'t mean shared ownership, login, or bonus terms, and all three are filed as separate listings.',
+          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host or operate Jaiho Arcade, and the APK file is never stored on this website. The Download button on Jaiho Arcade\'s app page leads to an outside download site.',
         ],
       },
       {
@@ -6716,19 +6724,19 @@ const allBlogPosts: BlogPost[] = [
           'Recorded details so far:',
           '• App name: Jaiho Arcade',
           '• Directory category: Arcade',
-          '• Current download source: jaihoarcade18.com',
+          '• Download source on 28 November 2026: jaihoarcade18.com (the app page no longer names one)',
           '• Software version: Not recorded',
           '• File size: Not recorded',
           '• Minimum Android version: Not recorded',
           '• Rating: Not recorded',
           '• Catalog last-checked date: 7 November 2026',
-          'This guide was independently checked on 28 November 2026: the jaihoarcade18.com link returned a normal response and loaded its page, with a page headline reading "Join in Jaiho Arcade!" and a tagline reading "365 Days of Non-Stop Cash Drops." Version numbers, permissions and the exact bonus amount were not part of that check and remain unconfirmed.',
+          'This guide was independently checked on 28 November 2026: the jaihoarcade18.com link returned a normal response and loaded its page, with a page headline reading "Join in Jaiho Arcade!". Version numbers, permissions and the exact bonus amount were not part of that check and remain unconfirmed.',
         ],
       },
       {
         heading: 'Is the Jaiho Arcade Download Link Live?',
         paragraphs: [
-          'Yes. jaihoarcade18.com loaded without error during this check. The page\'s own Download button runs as a script-triggered action rather than a plain static link, shown with a loading-style icon — typical of how these sideload landing pages present their install trigger, not a sign the link is broken.',
+          'It was on 28 November 2026: jaihoarcade18.com loaded without error during that check, and it has not been rechecked since the 22 December change. The page\'s own Download button ran as a script-triggered action rather than a plain static link, shown with a loading-style icon — typical of how these sideload landing pages present their install trigger, not a sign the link was broken.',
           'The platform\'s own page states a "Two Welcome Bonus" callout without listing a figure, a claim of "60+ Games," and badge icons reading Cashback, 24*7, 100%, and "6 Core+." None of these figures are independently verified by AllYonoUpdate.com — they are simply what the platform\'s own page displays.',
           'Game art on the page suggests a lobby that includes Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar, and Up Down, though some icons on the page aren\'t clearly labeled, so this list isn\'t exhaustive. Listed support channels include Telegram, a WhatsApp channel, Facebook, and an on-page live chat widget.',
         ],
@@ -6749,13 +6757,13 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety Checklist Before Installing',
         paragraphs: [
-          'Before installing an APK from outside an app store: confirm the address matches jaihoarcade18.com exactly, rather than a forwarded link or a shortened URL. Read which permissions the installer asks for. Check that no page is demanding an existing account password to "unlock" anything. None of these steps are specific to Jaiho Arcade — they apply to every APK listed in this directory.',
+          'Before installing an APK from outside an app store, look at the address you actually land on and check that the page is for Jaiho Arcade, not a different brand. Read which permissions the installer asks for. Check that no page is demanding an existing account password to "unlock" anything. None of these steps are specific to Jaiho Arcade — they apply to every APK listed in this directory.',
         ],
       },
       {
-        heading: 'State-by-State Legality Note',
+        heading: 'Legal Status in India',
         paragraphs: [
-          "A number of apps in this directory, Jaiho Arcade included, are not available in every Indian state. Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland and Sikkim restrict real-money gaming apps more heavily than other states do. This guide makes no claim about Jaiho Arcade's legal status where you live, so check your own state's current rules first. Online money games have been prohibited nationwide in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, a restriction that applies regardless of which app is involved.",
+          'Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games in every Indian state, whether skill or chance, and advertising them is also an offence. This guide records Jaiho Arcade for reference only.',
         ],
       },
       {
@@ -6766,12 +6774,12 @@ const allBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: 'Does AllYonoUpdate.com host the Jaiho Arcade APK file?', answer: "No. The Download button on Jaiho Arcade's app page leads directly to jaihoarcade18.com. No file is stored on this site." },
-      { question: 'Is the Jaiho Arcade download link currently working?', answer: 'Yes, confirmed on 28 November 2026 — the link returned a normal response and loaded its page. AllYonoUpdate.com has not installed or reviewed the file itself.' },
-      { question: 'Is Jaiho Arcade the same app as Jaiho Play or Jaiho Rummy?', answer: 'No. All three are separately listed platforms with separate domains — Jaiho Arcade at jaihoarcade18.com, Jaiho Play at jaihogo.com, and Jaiho Rummy at jaihorummy1.com. A shared name prefix doesn\'t mean shared ownership, login or bonus terms.' },
+      { question: 'Does AllYonoUpdate.com host the Jaiho Arcade APK file?', answer: 'No. The Download button on Jaiho Arcade\'s app page leads to an outside download site. No file is stored on this site.' },
+      { question: 'Is the Jaiho Arcade download link currently working?', answer: 'It was on 28 November 2026, when jaihoarcade18.com returned a normal response and loaded its page. The app page no longer names a domain, and the link has not been rechecked since 22 December 2026. AllYonoUpdate.com has not installed or reviewed the file itself.' },
+      { question: 'Is Jaiho Arcade the same app as Jaiho Play or Jaiho Rummy?', answer: 'No. All three are separate listings. Jaiho Play downloads from jaihogo.com, Jaiho Rummy\'s button now opens the Rush Gala download site (rushgala.club), and Jaiho Arcade\'s app page does not currently name a domain. A shared name prefix doesn\'t mean shared ownership, login or bonus terms.' },
       { question: 'What software version of Jaiho Arcade is available?', answer: "Not recorded. The All Yono directory doesn't have a confirmed software version, file size or minimum Android requirement on file for this app." },
       { question: 'What welcome bonus does Jaiho Arcade offer?', answer: 'The platform\'s own page references a "Two Welcome Bonus" without stating a figure. No bonus amount, minimum withdrawal, or promo code for Jaiho Arcade appears in this directory\'s records.' },
-      { question: 'Is Jaiho Arcade legal to download in my state?', answer: "That depends on your state's current rules. Several Indian states restrict real-money gaming apps more than others, and online money games have been nationally prohibited since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025." },
+      { question: 'Is Jaiho Arcade legal to download in my state?', answer: 'Not for money, in any state. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance.' },
       { question: 'How often is this guide reviewed?', answer: 'Whenever a meaningful change can be confirmed — the last-reviewed date above reflects the most recent check, not a continuously live feed.' },
     ],
     relatedArticles: [
@@ -6784,11 +6792,11 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'jaiho-apps-which-is-which',
     title: 'Jaiho Apps: Which Is Which? All 8 Jaiho-Branded Apps Compared',
-    metaDescription: 'Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win and Jaiho91 — eight separate apps sharing the Jaiho name, compared side by side.',
+    metaDescription: 'Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win and Jaiho91 compared. Updated 23 Dec 2026 with corrected download links.',
     h1: 'Jaiho Apps: Which Is Which? All 8 Jaiho-Branded Apps Compared',
     keywords: ['jaiho apps', 'jaiho apk', 'which jaiho app', 'jaiho play', 'jaiho spin', 'jaiho91', 'jahio 777'],
     publishedDate: '2026-12-07',
-    lastReviewedDate: '2026-12-07',
+    lastReviewedDate: '2026-12-23',
     postType: 'guide',
     image: { src: '/images/blog/jaiho-apps-which-is-which.webp', alt: 'Jaiho Apps: Which Is Which? — featured guide graphic' },
     relatedCategoryPath: '/new-yono-games/',
@@ -6796,20 +6804,29 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'The Short Answer',
         paragraphs: [
-          '"Jaiho" is used across 8 separate apps in this directory, not one. AllYonoUpdate.com currently tracks Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — each with its own download link, its own category, and no confirmed shared ownership between them. Six of the eight already have their own dedicated guide on this site; this page is the single comparison that ties all eight together.',
+          '"Jaiho" is used across 8 separate apps in this directory, not one. AllYonoUpdate.com currently tracks Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — each with its own app page, its own category, and no confirmed shared ownership between them. Six of the eight already have their own dedicated guide on this site; this page is the single comparison that ties all eight together.',
+        ],
+      },
+      {
+        heading: 'Update, 23 December 2026',
+        paragraphs: [
+          'This comparison was first published on 7 December 2026. When this site\'s app records were updated on 22 December 2026, several of the download domains below no longer matched them, so they have been corrected here.',
+          'Two buttons now open another app\'s site. Jaiho Rummy shares its referral link with Rush Gala, so its button opens the Rush Gala download site (rushgala.club). Jaiho Spin shares its referral link with Rummy Zip, so its button opens the Rummy Zip download site (rummyzip7.com). AllYonoUpdate.com does not know whether a Jaiho Rummy or Jaiho Spin account works on either site, so do not assume it does.',
+          'Three domains changed: Jahio 777 now points to jaiho77792.com (was jaiho77772.com), Jaiho Win to jaihowin9.com (was jaihowin11.com) and Jaiho91 to jaiho91api.com (was 91jaihoapp.com).',
+          'The Jaiho Arcade and Jaiho Slot app pages no longer name a download domain, so this page no longer names one either. The domains printed here on 7 December, jaihoarcade18.com and jaihoslots23.com, have not been rechecked.',
         ],
       },
       {
         heading: 'All 8 Jaiho Apps at a Glance',
         paragraphs: [
           '• Jaiho Play — category: rummy. Downloads from jaihogo.com. [App page](/app/jaiho-play/) · [Launch status](/blog/jaiho-play-launch-status/).',
-          '• Jahio 777 — category: sevens. Downloads from jaiho77772.com. [App page](/app/jahio-777/) · [APK guide](/blog/jahio-777-apk-guide/).',
-          '• Jaiho Arcade — category: arcade. Downloads from jaihoarcade18.com. [App page](/app/jaiho-arcade/) · [APK guide](/blog/jaiho-arcade-apk-guide/).',
-          '• Jaiho Rummy — category: rummy. Downloads from jaihorummy1.com. [App page](/app/jaiho-rummy/) — no dedicated guide yet.',
-          '• Jaiho Slot — category: slots. Downloads from jaihoslots23.com. [App page](/app/jaiho-slot/) — no dedicated guide yet.',
-          '• Jaiho Spin — category: spin. Downloads from jaihospin11.com. [App page](/app/jaiho-spin/) · [APK guide](/blog/jaiho-spin-apk-guide/).',
-          '• Jaiho Win — category: spin. Downloads from jaihowin11.com. [App page](/app/jaiho-win/) · [APK guide](/blog/jaiho-win-apk-guide/).',
-          '• Jaiho91 — category: rummy. Downloads from 91jaihoapp.com. [App page](/app/jaiho91/) · [APK guide](/blog/jaiho91-apk-guide/).',
+          '• Jahio 777 — category: sevens. Downloads from jaiho77792.com. [App page](/app/jahio-777/) · [APK guide](/blog/jahio-777-apk-guide/).',
+          '• Jaiho Arcade — category: arcade. The app page does not currently name a download domain. [App page](/app/jaiho-arcade/) · [APK guide](/blog/jaiho-arcade-apk-guide/).',
+          '• Jaiho Rummy — category: rummy. Its button opens the Rush Gala download site (rushgala.club). [App page](/app/jaiho-rummy/) — no dedicated guide yet.',
+          '• Jaiho Slot — category: slots. The app page does not currently name a download domain. [App page](/app/jaiho-slot/) — no dedicated guide yet.',
+          '• Jaiho Spin — category: spin. Its button opens the Rummy Zip download site (rummyzip7.com). [App page](/app/jaiho-spin/) · [APK guide](/blog/jaiho-spin-apk-guide/).',
+          '• Jaiho Win — category: spin. Downloads from jaihowin9.com. [App page](/app/jaiho-win/) · [APK guide](/blog/jaiho-win-apk-guide/).',
+          '• Jaiho91 — category: rummy. Downloads from jaiho91api.com. [App page](/app/jaiho91/) · [APK guide](/blog/jaiho91-apk-guide/).',
           'No bonus amount, referral terms, file size, or Android version requirement is independently verified for any of these 8 apps. Where a platform\'s own website states a figure, that figure is the publisher\'s own marketing claim, not something AllYonoUpdate.com has checked.',
         ],
       },
@@ -6817,47 +6834,48 @@ const allBlogPosts: BlogPost[] = [
         heading: 'Each Jaiho App, One at a Time',
         paragraphs: [
           'Jaiho Play is the only one of the 8 with a confirmed launch date: 15 October 2026. It is categorized as rummy, is featured in this directory, and is tagged LIVE. Its current download link points to jaihogo.com. See its [launch status page](/blog/jaiho-play-launch-status/) for what has been tracked since launch.',
-          'Jahio 777 — note the transposed spelling, "Jahio" rather than "Jaiho" — is grouped under this directory\'s sevens category, alongside other reel-and-number 777-style apps. Its current download link points to jaiho77772.com. It has its own [dedicated APK guide](/blog/jahio-777-apk-guide/) covering how 777-style apps typically work and a safety checklist. Not yet confirmed: launch date, bonus amount, file size.',
-          'Jaiho Arcade is filed under the arcade category. Its current download link points to jaihoarcade18.com. It has its own [dedicated APK guide](/blog/jaiho-arcade-apk-guide/), published 28 November 2026, covering its current download status and how it differs from Jaiho Play and Jaiho Rummy. Launch date, bonus amount, and file size remain unconfirmed for this entry.',
-          'Jaiho Rummy sits in the rummy category, the largest single category in this directory. Its current download link points to jaihorummy1.com. Of the eight apps covered here, this is one of only two with no dedicated guide yet — only its own app page. As with most entries here, its launch date, bonus amount, and file size aren\'t confirmed.',
-          'Jaiho Slot is categorized under slots. Its current download link points to jaihoslots23.com. Like Jaiho Rummy, it has no dedicated guide yet beyond its own app page. Launch date, bonus amount, and file size remain unconfirmed for this one too.',
-          'Jaiho Spin is categorized under spin. Its current download link points to jaihospin11.com. It has an existing [dedicated guide](/blog/jaiho-spin-apk-guide/) on this site, published 18 October 2026 — though that guide was written before three of the other seven apps covered here (Jahio 777, Jaiho Win, and Jaiho91) existed in this directory, so it should not be treated as the full picture of the Jaiho name. For Jaiho Spin itself, launch date, bonus amount, and file size are still unconfirmed.',
-          'Jaiho Win is also categorized under spin, a separate listing from Jaiho Spin despite sharing that category. Its current download link points to jaihowin11.com. It has its own [dedicated APK guide](/blog/jaiho-win-apk-guide/), published 26 November 2026, covering its current download status and how it relates to other Jaiho-named apps. Its launch date, bonus amount, and file size haven\'t been confirmed either.',
-          'Jaiho91 is categorized under rummy. Its current download link points to 91jaihoapp.com. It has its own [dedicated APK guide](/blog/jaiho91-apk-guide/) covering sequence-and-set rummy rules and a safety checklist. Launch date, bonus amount, and file size are not yet confirmed for Jaiho91.',
+          'Jahio 777 — note the transposed spelling, "Jahio" rather than "Jaiho" — is grouped under this directory\'s sevens category, alongside other reel-and-number 777-style apps. Its download link now points to jaiho77792.com. It has its own [dedicated APK guide](/blog/jahio-777-apk-guide/) covering how 777-style apps typically work and a safety checklist. Not yet confirmed: launch date, bonus amount, file size.',
+          'Jaiho Arcade is filed under the arcade category. Its app page does not currently name a download domain; the [dedicated APK guide](/blog/jaiho-arcade-apk-guide/), published 28 November 2026, records what its link showed on that date and how it differs from Jaiho Play and Jaiho Rummy. Launch date, bonus amount, and file size remain unconfirmed for this entry.',
+          'Jaiho Rummy sits in the rummy category, the largest single category in this directory. Its button opens the Rush Gala download site (rushgala.club), because Jaiho Rummy shares its referral link with Rush Gala. Of the eight apps covered here, this is one of only two with no dedicated guide yet — only its own app page. As with most entries here, its launch date, bonus amount, and file size aren\'t confirmed.',
+          'Jaiho Slot is categorized under slots. Its app page does not currently name a download domain. Like Jaiho Rummy, it has no dedicated guide yet beyond its own app page. Launch date, bonus amount, and file size remain unconfirmed for this one too.',
+          'Jaiho Spin is categorized under spin. Its button opens the Rummy Zip download site (rummyzip7.com), because Jaiho Spin shares its referral link with Rummy Zip. It has an existing [dedicated guide](/blog/jaiho-spin-apk-guide/) on this site, published 18 October 2026 — though that guide was written before three of the other seven apps covered here (Jahio 777, Jaiho Win, and Jaiho91) existed in this directory, so it should not be treated as the full picture of the Jaiho name. For Jaiho Spin itself, launch date, bonus amount, and file size are still unconfirmed.',
+          'Jaiho Win is also categorized under spin, a separate listing from Jaiho Spin despite sharing that category. Its download link now points to jaihowin9.com. It has its own [dedicated APK guide](/blog/jaiho-win-apk-guide/), published 26 November 2026, covering how it relates to other Jaiho-named apps. Its launch date, bonus amount, and file size haven\'t been confirmed either.',
+          'Jaiho91 is categorized under rummy. Its download link now points to jaiho91api.com. It has its own [dedicated APK guide](/blog/jaiho91-apk-guide/) covering sequence-and-set rummy rules and a safety checklist. Launch date, bonus amount, and file size are not yet confirmed for Jaiho91.',
         ],
       },
       {
         heading: 'Why So Many Apps Share the Jaiho Name',
         paragraphs: [
-          '"Jaiho" is a popular naming style reused by multiple separately operated apps in this space, the same way "Yono," "Spin," and "777" get reused across dozens of unrelated listings in this directory. A shared word in the name is not evidence of shared ownership, shared code, or a shared bonus system — each of the 8 apps above downloads from its own domain and should be treated as its own listing until proven otherwise.',
+          '"Jaiho" is a popular naming style reused by multiple separately operated apps in this space, the same way "Yono," "Spin," and "777" get reused across dozens of unrelated listings in this directory. A shared word in the name is not evidence of shared ownership, shared code, or a shared bonus system. Treat each of the 8 apps above as its own listing until shown otherwise.',
         ],
       },
       {
         heading: 'How to Avoid Downloading the Wrong One',
         paragraphs: [
-          'Match the download domain to the app page before tapping install — the 8 domains above do not overlap. Do not enter a referral or promo code from one Jaiho app into another; codes belong to the app they were issued for. Check the publisher name shown on the Android install screen rather than relying on the app\'s display name alone. Review the permissions requested at install time, and treat any "100% guaranteed" bonus or winning claim as marketing, not a verified fact.',
+          'Look at the site you actually land on before installing, and check it against the app page. For Jaiho Rummy and Jaiho Spin that will be the Rush Gala or Rummy Zip site, not a Jaiho one. Do not enter a referral or promo code from one Jaiho app into another; codes belong to the app they were issued for. Check the publisher name shown on the Android install screen rather than relying on the app\'s display name alone. Review the permissions requested at install time, and treat any "100% guaranteed" bonus or winning claim as marketing, not a checked fact.',
         ],
       },
       {
         heading: 'About This Listing',
         paragraphs: [
-          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host, or operate any of the 8 Jaiho-branded apps covered here, and none of their APK files is stored on this website. Every Download button on each app\'s own page leads directly to that platform\'s own website. Being listed here is not an endorsement.',
+          'AllYonoUpdate.com is an independent directory and update tracker. It does not develop, host, or operate any of the 8 Jaiho-branded apps covered here, and none of their APK files is stored on this website. Each app page\'s Download button leads to an outside download site; for Jaiho Rummy and Jaiho Spin, that is another app\'s site. Being listed here is not an endorsement.',
         ],
       },
       {
         heading: 'Notice',
         paragraphs: [
-          '18+ only. Online money games are prohibited in India under the Promotion and Regulation of Online Gaming Act, 2025. Some apps listed in this directory are not available in certain Indian states, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, and Sikkim — this page does not state that any specific app is legal or illegal in your location, so check your state\'s current regulations first. This page records information for reference and is not an invitation to play for money. AllYonoUpdate.com has not independently verified any bonus, referral, or reward claim shown on a platform\'s own website.',
+          '18+ only. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether they are games of skill or chance, and advertising them is also an offence. This page records information for reference and is not an invitation to play for money. AllYonoUpdate.com has not independently verified any bonus, referral, or reward claim shown on a platform\'s own website.',
         ],
       },
     ],
     faqs: [
-      { question: 'Are all the Jaiho apps the same?', answer: 'No. AllYonoUpdate.com tracks eight separate Jaiho-branded entries — Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — each with its own download link and no confirmed shared ownership.' },
-      { question: 'What is the difference between Jaiho Spin and Jaiho Win?', answer: 'Both are filed under this directory\'s spin category, but they are separate listings with separate download links — Jaiho Spin at jaihospin11.com and Jaiho Win at jaihowin11.com. A code or account for one does not carry over to the other.' },
-      { question: 'Why is it spelled "Jahio 777" instead of "Jaiho 777"?', answer: 'That is the spelling recorded for this specific listing, whose current download link runs through jaiho77772.com. Whether the transposed spelling is intentional branding or a lookalike naming pattern has not been independently confirmed — treat it as its own separate entry, not a typo for "Jaiho 777."' },
+      { question: 'Are all the Jaiho apps the same?', answer: 'No. AllYonoUpdate.com tracks eight separate Jaiho-branded entries — Jaiho Play, Jahio 777, Jaiho Arcade, Jaiho Rummy, Jaiho Slot, Jaiho Spin, Jaiho Win, and Jaiho91 — with no confirmed shared ownership. Two of them, Jaiho Rummy and Jaiho Spin, currently share a referral link with another app (Rush Gala and Rummy Zip).' },
+      { question: 'Why does the Jaiho Rummy button open Rush Gala?', answer: 'Jaiho Rummy shares its referral link with Rush Gala, so the button opens the Rush Gala download site (rushgala.club). Jaiho Spin is in the same position with Rummy Zip (rummyzip7.com). AllYonoUpdate.com does not know whether a Jaiho account works on either site.' },
+      { question: 'What is the difference between Jaiho Spin and Jaiho Win?', answer: 'Both are filed under this directory\'s spin category, but they are separate listings. Jaiho Spin\'s button opens the Rummy Zip download site (rummyzip7.com); Jaiho Win\'s points to jaihowin9.com. A code or account for one does not carry over to the other.' },
+      { question: 'Why is it spelled "Jahio 777" instead of "Jaiho 777"?', answer: 'That is the spelling recorded for this specific listing, whose download link now points to jaiho77792.com. Whether the transposed spelling is intentional branding or a lookalike naming pattern has not been independently confirmed — treat it as its own separate entry, not a typo for "Jaiho 777."' },
       { question: 'Which Jaiho apps still have no dedicated guide?', answer: 'Jaiho Rummy and Jaiho Slot are the only two of the eight without their own dedicated guide on this site — each currently has only its own app page.' },
       { question: 'Which Jaiho app launched most recently?', answer: 'Jaiho Play is the only one of the eight with a confirmed launch date — 15 October 2026. The other seven do not have a confirmed launch date on record; 7 November 2026 is only the date this directory last checked their listings, not when each app actually went live.' },
-      { question: 'Does AllYonoUpdate.com host any of these Jaiho APK files?', answer: 'No. AllYonoUpdate.com does not host or operate any APK files for any of the eight Jaiho-branded apps. Every Download button leads directly to that app\'s own platform website.' },
+      { question: 'Does AllYonoUpdate.com host any of these Jaiho APK files?', answer: 'No. AllYonoUpdate.com does not host or operate any APK files for any of the eight Jaiho-branded apps. Each Download button leads to an outside download site; for Jaiho Rummy and Jaiho Spin, that is another app\'s site.' },
       { question: 'Has AllYonoUpdate.com verified the bonus or referral terms for any Jaiho app?', answer: 'No. None of the eight Jaiho-branded listings in this directory has an independently verified bonus, referral, or reward amount. Any figure shown on a platform\'s own website is that publisher\'s own marketing claim.' },
     ],
     relatedArticles: [
@@ -6879,7 +6897,7 @@ const allBlogPosts: BlogPost[] = [
     h1: '123 Rummy, Three Weeks Later: Code Shared on Telegram, Bonus is Random',
     keywords: ['123 rummy bonus', '123 rummy promo code', 'is 123 rummy still live', '123 rummy update', '123 rummy apk'],
     publishedDate: '2026-12-09',
-    lastReviewedDate: '2026-12-09',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/123-rummy-three-weeks-status-check.webp', alt: '123 Rummy three-week status check — code shared on Telegram, bonus randomly assigned graphic' },
     relatedCategoryPath: '/app/123-rummy/',
@@ -6917,7 +6935,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Safety and Legal Note',
         paragraphs: [
-          "AllYonoUpdate.com does not host, distribute, or endorse the 123 Rummy APK, and has not independently verified any bonus, promo-code, or specification claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Confirm 123 Rummy's classification and your state's specific rules before playing. This is 18+ content.",
+          "AllYonoUpdate.com does not host, distribute, or endorse the 123 Rummy APK, and has not independently verified any bonus, promo-code, or specification claim appearing outside its own catalog entry. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This is 18+ content.",
         ],
       },
     ],

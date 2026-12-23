@@ -4,7 +4,7 @@ slug: "all-yono-games-list-2026"
 meta_description: "The full All Yono games list for 2026 — every Yono app by category (rummy, slots, arcade, 777, VIP, bingo), with recorded download links and versions."
 target_keyword: "yono all games list"
 date_published: "2026-06-25"
-date_modified: "2026-07-09"
+date_modified: "2026-12-23"
 robots: index,follow
 ---
 
@@ -114,7 +114,7 @@ This page is the full **All Yono games list** — a complete, regularly updated 
 
 ## Important information
 
-All apps on this page are listed for informational and reference purposes only. **For users 18+.** Some of these apps are not available in certain Indian states, including Andhra Pradesh, Telangana, Tamil Nadu, Odisha, Assam, Nagaland, Sikkim. Please check your local rules before downloading. **This site is not affiliated with SBI YONO or the State Bank of India** — "Yono" here refers to the gaming apps listed above, not the SBI banking application.
+All apps on this page are listed for informational and reference purposes only. **For users 18+.** Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether skill or chance. **This site is not affiliated with SBI YONO or the State Bank of India** — "Yono" here refers to the gaming apps listed above, not the SBI banking application.
 
 ## Frequently asked questions
 
