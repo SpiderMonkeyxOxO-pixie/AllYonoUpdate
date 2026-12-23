@@ -6958,7 +6958,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'New Yono Apps in December 2026: What Launched and What Changed',
     keywords: ['new yono apps december 2026', 'new yono games december 2026', 'new yono app', 'latest yono games', 'yono game update'],
     publishedDate: '2026-12-14',
-    lastReviewedDate: '2026-12-21',
+    lastReviewedDate: '2026-12-23',
     postType: 'launch-status',
     image: { src: '/images/blog/new-yono-apps-december-2026.webp', alt: 'December calendar with one glowing app tile beside three chain links, the last one broken' },
     relatedCategoryPath: '/new-yono-games/',
@@ -6976,6 +6976,7 @@ const allBlogPosts: BlogPost[] = [
           '• 13 Dec, [101Z](/app/101z/): Dead link replaced with 101z19.com.',
           '• 14 Dec, [777 Game](/app/777game/): Recorded links found redirecting to 123 Rummy.',
           '• 14 Dec, [Bet 213](/app/bet-213/): Both recorded addresses found offline.',
+          '• 22 Dec: [Download buttons for about 30 apps](/blog/yono-download-link-changes-22-december-2026/) began opening new addresses, including 101Z (now 101z18.com).',
           '• 21 Dec, [KKK Rummy](/app/kkk-rummy/): Launched at 8:00 AM IST.',
           'For 777 Game and Bet 213, the date is when we ran the check. The change itself may have happened earlier.',
         ],
@@ -7018,7 +7019,7 @@ const allBlogPosts: BlogPost[] = [
       { question: 'Which new Yono apps launched in December 2026?', answer: 'Two so far: Spin Dost on 1 December and KKK Rummy on 21 December, both at 8:00 AM IST.' },
       { question: 'Why does the 777 Game link open 123 Rummy?', answer: 'Both recorded 777 Game addresses redirected to the 123 Rummy site when we tested them on 14 December 2026. We have found no official explanation.' },
       { question: 'Is Bet 213 working?', answer: 'The two addresses we have on record did not resolve on 14 December 2026, and we have no confirmed replacement.' },
-      { question: 'What is the new 101Z link?', answer: '101z19.com opened normally when we checked it on 13 and 14 December 2026. The older 101zvip2.com address is offline.' },
+      { question: 'What is the new 101Z link?', answer: 'Since 22 December 2026, the 101Z button opens 101z18.com. Before that, from 13 December, it opened 101z19.com, which loaded normally when we checked it on 13 and 14 December. The older 101zvip2.com address is offline.' },
     ],
     relatedArticles: [
       { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
@@ -7026,6 +7027,7 @@ const allBlogPosts: BlogPost[] = [
       { label: 'New Yono Apps, November 2026', href: '/blog/new-yono-apps-november-2026/' },
       { label: 'Spin Dost Launch Status', href: '/blog/spin-dost-launch-status/' },
       { label: 'KKK Rummy Launch Status', href: '/blog/kkk-rummy-launch-status/' },
+      { label: 'Download Links: What Changed on 22 December', href: '/blog/yono-download-link-changes-22-december-2026/' },
     ],
   },
   {
@@ -7190,6 +7192,86 @@ const allBlogPosts: BlogPost[] = [
       { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
       { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
       { label: 'New Yono Games', href: '/new-yono-games/' },
+    ],
+  },
+  {
+    slug: 'yono-download-link-changes-22-december-2026',
+    title: 'Yono App Download Links: What Changed on 22 December 2026',
+    metaDescription: "On 22 Dec 2026 about 30 download buttons on this site began opening new addresses. Four now open another brand's site, and 101Z changed twice.",
+    h1: 'Yono App Download Links: What Changed on 22 December 2026',
+    keywords: ['yono app link changed', 'yono new link', 'yono download link change', 'yono game update', '101z new link'],
+    publishedDate: '2026-12-23',
+    lastReviewedDate: '2026-12-23',
+    postType: 'launch-status',
+    image: { src: '/images/blog/yono-download-link-changes-22-december-2026.webp', alt: 'A row of signposts whose arrows have been turned to point a new way, four of them painted a different colour' },
+    relatedCategoryPath: '/latest-updates/',
+    sections: [
+      {
+        heading: 'Quick Answer',
+        paragraphs: [
+          "On 22 December 2026, the Download buttons for about 30 apps on AllYonoUpdate.com began opening different addresses from the ones they opened before. Most apps kept their name and moved to a new address. Four now open another brand's site: Jaiho Rummy, Jaiho Spin, Rummy77 and Top Rummy. To see where a button goes today, open that app's page on this site. Most app pages name the address their button opens.",
+        ],
+      },
+      {
+        heading: 'What changed on 22 December',
+        paragraphs: [
+          'This site updated its app records on 22 December. For about 30 apps, the Download button now opens a different address from the one it opened before. In most cases the app name stayed the same and only the address changed. Jeet Spin, Jaiho Win, OK Rummy and Yono Slots are four of them.',
+          'This page does not repeat every old address. Each app page shows the address its button opens now.',
+        ],
+      },
+      {
+        heading: 'How to check where a button goes',
+        paragraphs: [
+          "Open the app's page on this site, for example [Jeet Spin](/app/jeet-spin/). The Download button is on that page, and for most apps the page also names the address the button opens. If the address you saved doesn't match the page, go by the page: it reflects this site's current record.",
+        ],
+      },
+      {
+        heading: "Four buttons now open another brand's site",
+        paragraphs: [
+          '• [Jaiho Rummy](/app/jaiho-rummy/) opens the Rush Gala site (rushgala.club).',
+          '• [Jaiho Spin](/app/jaiho-spin/) opens the Rummy Zip site (rummyzip7.com).',
+          '• [Rummy77](/app/rummy77/) opens the Maha Games site (mahagames49.com).',
+          '• [Top Rummy](/app/top-rummy/) opens the Spin Rummy site (spinrummy.cx).',
+          'Each of these app pages already says so. We have not confirmed whether an account made in one app works in the other. Until we know, treat the site that opens as a separate app.',
+          'KKK Rummy is not part of this change. Since its launch on 21 December, its button has opened sagaslots22.com, a Saga Slots-branded page that the operator confirmed is the KKK Rummy link. The Saga Slots button now opens that same address.',
+        ],
+      },
+      {
+        heading: '101Z changed twice this month',
+        paragraphs: [
+          "101Z's old address, 101zvip2.com, stopped resolving in November. On 13 December we recorded a working replacement, 101z19.com. Since 22 December the [101Z button](/app/101z/) has opened 101z18.com instead. That is two changes in under two weeks, so a 101Z address saved earlier this month may no longer be the one we list. The November outage is covered in the [101Z and Bet 213 status check](/blog/101z-bet-213-link-status-november-2026/).",
+        ],
+      },
+      {
+        heading: 'If you saved an old link',
+        paragraphs: [
+          "• A different address from the one you saved doesn't make it fake. A matching address doesn't make it safe either.",
+          "• Before you rely on a saved address, compare it with the app's page here.",
+          '• Be wary of "new link" messages forwarded in chats. Check any such link against the app page before using it.',
+          "• If you already have one of these apps installed and something in it is unclear, ask that app's support from inside the app rather than following a new link.",
+          "The month's launches and earlier link changes, including 777 Game and Bet 213, are in [New Yono Apps, December 2026](/blog/new-yono-apps-december-2026/).",
+        ],
+      },
+      {
+        heading: 'About these listings',
+        paragraphs: [
+          'A listing here records that an app exists. It is not a recommendation, and AllYonoUpdate.com does not own, run or host any of these apps. Apps of this kind are 18+. Online money games, whether based on skill or chance, have been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, and advertising them is also an offence.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Why does a Yono app's download button open a different address now?", answer: "On 22 December 2026, the Download buttons for about 30 apps on this site started opening new addresses. Each app's page here shows our current record." },
+      { question: "Which apps now open another brand's site?", answer: 'Four: Jaiho Rummy opens Rush Gala (rushgala.club), Jaiho Spin opens Rummy Zip (rummyzip7.com), Rummy77 opens Maha Games (mahagames49.com) and Top Rummy opens Spin Rummy (spinrummy.cx).' },
+      { question: 'What address does the 101Z button open now?', answer: 'Since 22 December 2026 it opens 101z18.com. From 13 December until then it opened 101z19.com.' },
+      { question: 'Will my account work on the new site?', answer: 'We have not confirmed that for any of these apps. Treat a site from another brand as a separate app.' },
+      { question: 'Why does the KKK Rummy link open a Saga Slots page?', answer: 'It has done so since launch on 21 December 2026, and the operator confirmed that sagaslots22.com is the KKK Rummy link. We do not know why the page carries that name.' },
+    ],
+    relatedArticles: [
+      { label: 'New Yono Apps, December 2026', href: '/blog/new-yono-apps-december-2026/' },
+      { label: '101Z and Bet 213 Link Status Check', href: '/blog/101z-bet-213-link-status-november-2026/' },
+      { label: 'KKK Rummy Launch Status', href: '/blog/kkk-rummy-launch-status/' },
+      { label: 'Jaiho Apps: Which Is Which?', href: '/blog/jaiho-apps-which-is-which/' },
+      { label: 'Every Yono App Launch in 2026', href: '/blog/yono-app-launches-2026/' },
     ],
   },
 ];
