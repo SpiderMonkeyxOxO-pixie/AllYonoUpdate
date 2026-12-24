@@ -73,3 +73,15 @@ export function getAppByName(name: string): AppEntry | undefined {
 export function sortNewestFirst(list: AppEntry[]): AppEntry[] {
   return [...list].sort((a, b) => (a.updated < b.updated ? 1 : -1));
 }
+
+/**
+ * App pages Google may index. Every other /app/ page gets a Google-only noindex,
+ * because 65 of the 69 pages were near-copies of each other (24 Dec 2026 audit).
+ * Add a slug here only after its page has been rewritten with facts of its own.
+ */
+const GOOGLE_INDEXABLE_APP_SLUGS = new Set(['777game', 'cash-rummy', 'kkk-rummy', 'money-rummy']);
+
+export const isGoogleIndexable = (slug: string) => GOOGLE_INDEXABLE_APP_SLUGS.has(slug);
+
+/** Date the Google-only noindex was added. */
+export const NOINDEX_RECRAWL_LASTMOD = '2026-12-24';

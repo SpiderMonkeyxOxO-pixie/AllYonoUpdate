@@ -4,7 +4,7 @@ import FaqAccordion from '../../components/FaqAccordion.astro';
 import ComplianceNotice from '../../components/ComplianceNotice.astro';
 import { buildSoftwareApplicationSchema, buildFaqSchema } from '../../lib/schema';
 import { categories } from '../../data/categories';
-import { apps, type AppEntry } from '../../lib/apps';
+import { apps, isGoogleIndexable, type AppEntry } from '../../lib/apps';
 
 export function getStaticPaths() {
   return apps.map((app) => ({ params: { slug: app.slug }, props: { app } }));
@@ -36,6 +36,7 @@ const hasSpecs = app.softwareVersion !== null || app.fileSize !== null || app.mi
   ogTitle={title}
   ogDescription={app.description}
   robots="index, follow"
+  googlebot={isGoogleIndexable(app.slug) ? undefined : 'noindex, follow'}
   keywords={[app.targetKeyword]}
 >
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />

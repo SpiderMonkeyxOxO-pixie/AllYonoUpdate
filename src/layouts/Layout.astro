@@ -11,6 +11,8 @@ interface Props {
   ogDescription?: string;
   ogImage?: string;
   robots?: string;
+  /** Extra rule for Google only. Google applies the stricter of this and `robots`. */
+  googlebot?: string;
   keywords?: string[];
   canonical?: boolean;
 }
@@ -23,6 +25,7 @@ const {
   ogDescription,
   ogImage = '/logo.webp',
   robots = 'index, follow',
+  googlebot,
   keywords,
   canonical = true,
 } = Astro.props;
@@ -42,6 +45,7 @@ const pageTitle = rawTitle ? title : `${title} | All Yono Update`;
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
+    {googlebot && <meta name="googlebot" content={googlebot} />}
     {keywords && keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
     <meta name="generator" content={Astro.generator} />
 
