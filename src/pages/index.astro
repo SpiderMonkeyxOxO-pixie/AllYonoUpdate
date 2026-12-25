@@ -7,6 +7,7 @@ import FaqAccordion from '../components/FaqAccordion.astro';
 import { notices } from '../data/notices';
 import { getPromoCodes } from '../lib/promoCodes';
 import PromoLive from '../components/PromoLive.astro';
+import ComingSoonHighlight from '../components/ComingSoonHighlight.astro';
 import { externalGuideUrl, externalIndiaUrl, telegramUrl } from '../data/nav';
 import { categories } from '../data/categories';
 import { hubs } from '../data/hubs';
@@ -144,6 +145,22 @@ const faqSchema = {
     >
       Join the Telegram Channel <Icon name="arrow-up-right" class="h-3.5 w-3.5" />
     </a>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-3 lg:px-8">
+    <ComingSoonHighlight
+      name="Glow Rummy"
+      image="/images/games/glow-rummy.jpg"
+      releaseIso="2027-01-04T08:00:00+05:30"
+      releaseDateLabel="4 January 2027"
+      releaseWindowLabel="8:00 AM IST"
+      heading="Next launch: Glow Rummy, 4 January"
+      description="First new release on our 2027 calendar. We have logged its date and icon; the link, bonus and games are still blank and will be filled in once checked."
+      ctaLabel="See Every Launch Date"
+      ctaHref="/blog/yono-app-launches-2026/"
+      ctaExternal={false}
+      status="Launching Soon"
+    />
   </section>
 
   <section class="mx-auto max-w-5xl px-4 py-6 lg:px-8">

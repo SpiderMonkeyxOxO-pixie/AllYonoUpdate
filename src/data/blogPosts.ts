@@ -7037,7 +7037,7 @@ const allBlogPosts: BlogPost[] = [
     h1: 'New Yono Games in 2026: The Latest Launch and Every Date Since July',
     keywords: ['new yono game launch 2026', 'yono app launches 2026', 'yono new game coming soon', 'new yono game launch today', 'upcoming yono games'],
     publishedDate: '2026-12-15',
-    lastReviewedDate: '2026-12-21',
+    lastReviewedDate: '2026-12-25',
     postType: 'launch-status',
     image: { src: '/images/blog/yono-app-launches-2026.webp', alt: 'A timeline ribbon with twelve app tiles placed along it from July to December' },
     relatedCategoryPath: '/new-yono-games/',
@@ -7045,7 +7045,7 @@ const allBlogPosts: BlogPost[] = [
       {
         heading: 'Latest launch',
         paragraphs: [
-          'KKK Rummy is the newest Yono game in our records. Its release came on Monday, 21 December 2026 at 8:00 AM IST; you will find the download link on the [KKK Rummy app page](/app/kkk-rummy/). Its operator, bonus and game list are still unconfirmed; the [launch report](/blog/kkk-rummy-launch-status/) tracks what is open. As of 21 December, no further Yono launch in our records has a date.',
+          'KKK Rummy is the newest Yono game in our records. Its release came on Monday, 21 December 2026 at 8:00 AM IST; you will find the download link on the [KKK Rummy app page](/app/kkk-rummy/). Its operator, bonus and game list are still unconfirmed; the [launch report](/blog/kkk-rummy-launch-status/) tracks what is open. Next is Glow Rummy, due on Monday, 4 January 2027 at 8:00 AM IST. We do not have a confirmed download link yet.',
         ],
       },
       {
@@ -7088,7 +7088,7 @@ const allBlogPosts: BlogPost[] = [
         heading: 'How to know when the next one is coming',
         paragraphs: [
           'Recent launches were announced between one and six days early, with a date and an 8:00 AM time, before any download link was public. When a new date has been confirmed, this site has given it its own launch post, and the app appears on the [new Yono games page](/new-yono-games/) once it is listed.',
-          'KKK Rummy followed that pattern: we recorded its date on 16 December, five days before it went live. No later launch has a date in our records as of 21 December.',
+          'KKK Rummy followed that pattern: we recorded its date on 16 December, five days before it went live. Glow Rummy has a longer lead: we recorded its 4 January 2027 date on 25 December, ten days ahead.',
           'Until then, treat any "new Yono game" link without a confirmed date with care. Our monthly editions record what actually launched: [October](/blog/new-yono-apps-october-2026/), [November](/blog/new-yono-apps-november-2026/) and [December](/blog/new-yono-apps-december-2026/).',
         ],
       },
@@ -7101,7 +7101,7 @@ const allBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: 'Is a new Yono game coming soon?', answer: 'No date is on record as of 21 December 2026. The newest launch is KKK Rummy, which went live that day at 8:00 AM IST. When another date is confirmed, it gets its own launch post here.' },
+      { question: 'Is a new Yono game coming soon?', answer: 'Yes. Glow Rummy is due on 4 January 2027 at 8:00 AM IST. We have not confirmed its link, bonus or games yet. The newest app you can already open is KKK Rummy, live since 21 December 2026.' },
       { question: 'What was the last new Yono app?', answer: 'KKK Rummy, launched on 21 December 2026 at 8:00 AM IST.' },
       { question: 'How many Yono apps launched in 2026?', answer: 'This directory recorded 13 launches from 23 July to 21 December 2026. It has no launch records from before July.' },
       { question: 'What time do new Yono games launch?', answer: 'Every launch with a recorded time went live between 7:00 and 9:00 AM IST, and the last eight were at 8:00 AM.' },
